@@ -314,7 +314,9 @@
    "title": "与总部联络",
    "goal": "收报并回发，留意电量",
    "receive": [
-    "6"
+    "63",
+    "61",
+    "41"
    ],
    "send": [
     "13",
@@ -322,7 +324,12 @@
     "52"
    ],
    "max_mistakes": 5,
-   "receive_unit": 0.2,
+   "receive_unit": 0.13,
+   "receive_level": 6,
+   "trace_hold": 0.15,
+   "replays": 1,
+   "receive_burst": 2,
+   "check_whole": true,
    "battery": true
   },
   {

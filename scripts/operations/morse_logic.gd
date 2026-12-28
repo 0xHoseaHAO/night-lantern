@@ -11,6 +11,14 @@ var dot_time: float = 0.15
 var dash_time: float = 0.45
 var tolerance: float = 0.15
 var receive_unit: float = 0.25
+## Seconds the waveform lingers after playback; negative keeps it, zero hides it.
+var trace_hold: float = -1.0
+## Manual replays allowed per burst; negative is unlimited.
+var replays: int = -1
+var receive_burst: int = 1
+var check_whole: bool = false
+var replays_left: int = 0
+var after_time: float = 0.0
 
 var phase: Phase = Phase.RECEIVE
 var queue: Array[Dictionary] = []
@@ -36,6 +44,10 @@ func _init(data: Dictionary = {}) -> void:
 	dash_time = float(config.get("dash_time", dot_time * 3.0))
 	tolerance = float(config.get("tolerance", 0.15))
 	receive_unit = float(config.get("receive_unit", 0.25))
+	trace_hold = float(config.get("trace_hold", -1.0))
+	replays = int(config.get("replays", -1))
+	receive_burst = maxi(1, int(config.get("receive_burst", 1)))
+	check_whole = bool(config.get("check_whole", false))
 	stealth = bool(config.get("stealth", false))
 	exposure_rate = float(config.get("exposure_rate", 0.6))
 	cool_rate = float(config.get("cool_rate", 0.35))
@@ -54,6 +66,11 @@ func _init(data: Dictionary = {}) -> void:
 
 
 func _enqueue(groups: Array[String], which: Phase) -> void:
+	if which == Phase.RECEIVE and receive_burst > 1:
+		var all := "".join(groups)
+		for i in range(0, all.length(), receive_burst):
+			queue.append({"digit": all.substr(i, receive_burst), "group": floori(float(i) / receive_burst), "phase": which})
+		return
 	for g in groups.size():
 		for digit in groups[g]:
 			queue.append({"digit": digit, "group": g, "phase": which})
@@ -63,6 +80,8 @@ func _start_current() -> void:
 	phase = queue[index].phase
 	entered = ""
 	playback_time = 0.0
+	after_time = 0.0
+	replays_left = replays
 	holding = false
 	hold_time = 0.0
 
@@ -72,7 +91,10 @@ func current_digit() -> String:
 
 
 func expected() -> String:
-	return str(code_table.get(current_digit(), ""))
+	var out := ""
+	for digit in current_digit():
+		out += str(code_table.get(digit, ""))
+	return out
 
 
 func phase_progress() -> Vector2i:
@@ -80,25 +102,37 @@ func phase_progress() -> Vector2i:
 	var done := 0
 	for i in queue.size():
 		if queue[i].phase == phase:
-			total += 1
+			var n := str(queue[i].digit).length()
+			total += n
 			if i < index:
-				done += 1
+				done += n
 	return Vector2i(done, total)
 
 
 func playback_segments() -> Array[Vector2]:
 	var segments: Array[Vector2] = []
 	var t := receive_unit * 2.0
-	for symbol in expected():
-		var length := receive_unit if symbol == "." else receive_unit * 3.0
-		segments.append(Vector2(t, t + length))
-		t += length + receive_unit
+	for digit in current_digit():
+		for symbol in str(code_table.get(digit, "")):
+			var length := receive_unit if symbol == "." else receive_unit * 3.0
+			segments.append(Vector2(t, t + length))
+			t += length + receive_unit
+		t += receive_unit * 2.0
 	return segments
 
 
 func playback_length() -> float:
 	var segments := playback_segments()
 	return segments[-1].y if not segments.is_empty() else 0.0
+
+
+## Opacity of the received waveform, fading out once trace_hold runs down.
+func trace_alpha() -> float:
+	if trace_hold < 0.0:
+		return 1.0
+	if trace_hold == 0.0:
+		return 0.0
+	return clampf(1.0 - after_time / trace_hold, 0.0, 1.0)
 
 
 func is_playing_back() -> bool:
@@ -120,7 +154,11 @@ func tick(delta: float) -> void:
 	if not is_playing():
 		return
 	if phase == Phase.RECEIVE:
-		playback_time = minf(playback_time + delta, playback_length())
+		var length := playback_length()
+		var next := playback_time + delta
+		playback_time = minf(next, length)
+		if next > length:
+			after_time += next - length
 	elif holding:
 		hold_time += delta
 	if stealth and phase == Phase.SEND:
@@ -147,10 +185,26 @@ func charge() -> void:
 	changed.emit()
 
 
+func can_replay() -> bool:
+	return replays < 0 or replays_left > 0
+
+
 func replay() -> void:
-	if is_playing() and phase == Phase.RECEIVE:
-		playback_time = 0.0
+	if not is_playing() or phase != Phase.RECEIVE:
+		return
+	if not can_replay():
+		message = "这一段的重听次数用完了"
 		changed.emit()
+		return
+	if replays >= 0:
+		replays_left -= 1
+	_restart_playback()
+	changed.emit()
+
+
+func _restart_playback() -> void:
+	playback_time = 0.0
+	after_time = 0.0
 
 
 func enter_symbol(symbol: String) -> void:
@@ -206,10 +260,13 @@ func undo() -> void:
 func _append(symbol: String) -> void:
 	entered += symbol
 	var want := expected()
-	if not want.begins_with(entered):
+	var wrong := not want.begins_with(entered)
+	if check_whole and phase == Phase.RECEIVE:
+		wrong = entered.length() >= want.length() and entered != want
+	if wrong:
 		entered = ""
 		if phase == Phase.RECEIVE:
-			playback_time = 0.0
+			_restart_playback()
 		_mistake("点划不对，重新来这一位", "收发错误过多，电报中断")
 		return
 	if entered.length() < want.length():

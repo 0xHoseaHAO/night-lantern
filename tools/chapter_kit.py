@@ -126,10 +126,29 @@ def tuning(title, goal, callsign, target, start, decoys=(), width=7, limit=60, *
     return d
 
 
-def morse(title, goal, receive=(), send=(), **kw):
+# Receive difficulty ladder, one rung per receive step in chapter order.
+# unit: seconds per dot; hold: seconds the waveform stays after playback (0 = lamp only);
+# replays: manual replays per burst; burst: digits played together.
+RECEIVE_LEVELS = [
+    (0.20, 1.5, 3, 1),
+    (0.185, 1.1, 3, 1),
+    (0.17, 0.8, 2, 1),
+    (0.155, 0.5, 2, 1),
+    (0.145, 0.35, 2, 2),
+    (0.13, 0.15, 1, 2),
+    (0.12, 0.0, 1, 2),
+]
+
+
+def morse(title, goal, receive=(), send=(), level=0, **kw):
     n = sum(len(g) for g in list(receive) + list(send))
     d = {"type": "morse", "title": title, "goal": goal, "receive": list(receive), "send": list(send),
          "max_mistakes": max(4, n // 2 + 2), "receive_unit": 0.25 if n <= 5 else 0.2}
+    if level:
+        unit, hold, replays, burst = RECEIVE_LEVELS[level - 1]
+        d["max_mistakes"] = min(d["max_mistakes"], 5 if send else 4)
+        d.update({"receive_level": level, "receive_unit": unit, "trace_hold": hold,
+                  "replays": replays, "receive_burst": burst, "check_whole": True})
     d.update(kw)
     return d
 

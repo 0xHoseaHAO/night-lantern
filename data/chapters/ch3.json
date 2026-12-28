@@ -609,7 +609,8 @@
    "title": "抄收密电",
    "goal": "抄下密电并回发确认",
    "receive": [
-    "2"
+    "24",
+    "63"
    ],
    "send": [
     "14",
@@ -617,7 +618,12 @@
     "5"
    ],
    "max_mistakes": 5,
-   "receive_unit": 0.2,
+   "receive_unit": 0.155,
+   "receive_level": 4,
+   "trace_hold": 0.5,
+   "replays": 2,
+   "receive_burst": 1,
+   "check_whole": true,
    "place": "中央苏区"
   },
   {
@@ -800,7 +806,12 @@
    ],
    "send": [],
    "max_mistakes": 4,
-   "receive_unit": 0.25,
+   "receive_unit": 0.145,
+   "receive_level": 5,
+   "trace_hold": 0.35,
+   "replays": 2,
+   "receive_burst": 2,
+   "check_whole": true,
    "place": "川陕苏区"
   },
   {

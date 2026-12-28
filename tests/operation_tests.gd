@@ -135,7 +135,8 @@ func test_morse() -> bool:
 	wb.retry_step()
 	m = view.morse()
 	for i in m.max_mistakes:
-		m.enter_symbol("-" if m.expected()[0] == "." else ".")
+		for symbol in m.expected():
+			m.enter_symbol("-" if symbol == "." else ".")
 	check(m.state, OperationLogic.State.FAILED, "morse failure")
 	check(wb.overlay.visible, true, "morse failure overlay")
 	press("replay")

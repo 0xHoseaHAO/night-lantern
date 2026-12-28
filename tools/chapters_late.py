@@ -41,7 +41,7 @@ chapter("ch5", "第五章 夜路灯笼", "1935", "贵州赤水河、乌江一带
               kind="tent", floor="grass_dark", path="clay", sky="#222a3a", ambient="#7a8aa0", ambient_energy=0.55, sun=0.25, lamp=2.0, trees=6, seed=5),
         [D("intro"), D("lesson"),
          tuning("侦收敌台", "在干扰中找到敌台", "敌台", 58, 8, [(30, "杂台"), (85, "商台")], drift=3, noise=amb("interference")),
-         morse("抄收密电", "抄下敌台密电", ["12", "34", "56", "1"]),
+         morse("抄收密电", "抄下敌台密电", ["12", "34", "56", "1"], level=7),
          build("grid", "破译密电", "按坐标在密本里找出每个字", "敌军三路来袭", pages=3, per=9, seed=5, offsets=[1, 2, 1]),
          D("verify"),
          choice("复核电文", "对照两份情报，核实敌军兵力", [

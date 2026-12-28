@@ -14,6 +14,7 @@ var input_strip: MorseStrip
 var trace: Control
 var receive_row: HBoxContainer
 var send_row: HBoxContainer
+var replay_button: Button
 var key_button: Button
 var key_sprite: TextureRect
 var tone: MorseTone
@@ -65,7 +66,8 @@ func _build() -> void:
 	add_child(receive_row)
 	receive_row.add_child(UiKit.button("点 J", func() -> void: morse().enter_symbol(".")))
 	receive_row.add_child(UiKit.button("划 K", func() -> void: morse().enter_symbol("-")))
-	receive_row.add_child(UiKit.button("重听", func() -> void: morse().replay()))
+	replay_button = UiKit.button("重听", func() -> void: morse().replay())
+	receive_row.add_child(replay_button)
 	receive_row.add_child(UiKit.button("", func() -> void: morse().undo(), false, "undo"))
 
 	send_row = HBoxContainer.new()
@@ -102,6 +104,10 @@ func _on_reset() -> void:
 	var m := morse()
 	if m.phase == MorseLogic.Phase.RECEIVE:
 		m.message = "看清信号的长短，记下点和划"
+		if m.trace_hold == 0.0:
+			m.message = "只看信号灯，听出点和划"
+		elif m.trace_hold > 0.0:
+			m.message = "波形很快消失，记住点和划"
 	else:
 		m.message = "按电码发出这一位"
 	for child in table_row.get_children():
@@ -126,8 +132,19 @@ func _update_view() -> void:
 	receive_row.visible = receiving
 	send_row.visible = not receiving
 	if receiving:
-		digit_label.text = "接收中的数字：%d 个符号" % m.expected().length()
+		var count := m.current_digit().length()
+		if count > 1:
+			digit_label.text = "连续接收 %d 位：%d 个符号" % [count, m.expected().length()]
+		else:
+			digit_label.text = "接收中的数字：%d 个符号" % m.expected().length()
 		help_text = "短闪为点，长闪为划。J 输入点，K 输入划，R 重听，Z 撤销。"
+		if m.check_whole:
+			help_text = "短闪为点，长闪为划。J 点，K 划，R 重听，Z 撤销。输完整段后判定。"
+		if m.replays >= 0:
+			replay_button.text = "重听%d" % m.replays_left
+		else:
+			replay_button.text = "重听"
+		replay_button.disabled = not m.can_replay()
 		digit_strip.code = ""
 	else:
 		digit_label.text = "发出 %s" % m.current_digit()
@@ -141,6 +158,7 @@ func _update_view() -> void:
 	if m.state == OperationLogic.State.SUCCEEDED:
 		digit_label.text = "全部电码已完成"
 	input_label.text = "已输入" if not m.entered.is_empty() else "尚未输入"
+	input_label.visible = m.entered.length() <= 3
 	input_strip.code = m.entered
 	key_sprite.texture = _key_frames.get_frame_texture("down" if m.holding else "up", 0)
 	prop_state.emit("key", "down" if m.holding else "up")
@@ -231,6 +249,10 @@ func _draw_trace(c: Control) -> void:
 	var span := 168.0
 	var y := 16.0
 	if m.phase == MorseLogic.Phase.RECEIVE:
+		var alpha := m.trace_alpha()
+		if alpha <= 0.0:
+			c.draw_line(Vector2(left, y), Vector2(left + span, y), UiKit.LINE)
+			return
 		var total := maxf(0.01, m.playback_length())
 		var unit := minf(span / total, 70.0)
 		c.draw_line(Vector2(left, y), Vector2(left + total * unit, y), UiKit.LINE)
@@ -238,7 +260,7 @@ func _draw_trace(c: Control) -> void:
 			if m.playback_time <= seg.x:
 				break
 			var end := minf(seg.y, m.playback_time)
-			c.draw_rect(Rect2(roundf(left + seg.x * unit), y - 4, roundf((end - seg.x) * unit), 8), UiKit.ACCENT)
+			c.draw_rect(Rect2(roundf(left + seg.x * unit), y - 4, roundf((end - seg.x) * unit), 8), Color(UiKit.ACCENT, alpha))
 	else:
 		var full := m.dash_time + m.tolerance * 2.0
 		var unit := span / full

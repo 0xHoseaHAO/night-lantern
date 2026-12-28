@@ -339,6 +339,61 @@ func test_pacing() -> bool:
 	return true
 
 
+func test_receive_difficulty() -> bool:
+	var prev: MorseLogic = null
+	var prev_len := 0
+	var rungs := 0
+	for entry: Dictionary in LevelData.load_level(Timeline.INDEX).chapters:
+		var level := LevelData.load_level(str(entry.level))
+		for s: Dictionary in level.steps:
+			if s.type != "morse" or (s.receive as Array).is_empty():
+				continue
+			rungs += 1
+			var name := "%s %s" % [entry.id, s.title]
+			var step := LevelData.resolve_step(level, s)
+			var m := MorseLogic.new(step)
+			var n := "".join(s.receive).length()
+			check(int(s.get("receive_level", 0)), rungs, name + " receive level")
+			check(m.receive_unit <= 0.2 and m.trace_hold >= 0.0 and m.replays >= 0 and m.check_whole, true, name + " harder receive")
+			if prev != null:
+				check(m.receive_unit < prev.receive_unit, true, name + " faster")
+				check(m.trace_hold < prev.trace_hold, true, name + " shorter trace")
+				check(m.replays <= prev.replays, true, name + " no more replays")
+				check(m.receive_burst >= prev.receive_burst, true, name + " burst grows")
+				check(n >= prev_len, true, name + " receive length grows")
+			prev = m
+			prev_len = n
+			var easy := MorseLogic.new(LevelData.relax(step))
+			check(easy.trace_hold < 0.0 and easy.replays < 0 and easy.receive_burst == 1 and not easy.check_whole, true, name + " demo stays easy")
+	check(rungs, 7, "receive steps")
+
+	var table := {"1": ".-", "2": "-.."}
+	var m := MorseLogic.new({"code_table": table, "receive": ["12", "1"], "receive_burst": 2, "replays": 1,
+		"trace_hold": 1.0, "check_whole": true, "max_mistakes": 3})
+	check(m.expected(), ".--..", "burst joins digits")
+	check(m.phase_progress(), Vector2i(0, 3), "progress counts digits")
+	var segs := m.playback_segments()
+	check(is_equal_approx(segs[2].x - segs[1].y, m.receive_unit * 3.0), true, "gap between burst digits")
+	m.tick(m.playback_length() + 0.5)
+	check(is_equal_approx(m.trace_alpha(), 0.5), true, "trace fades")
+	m.replay()
+	check(m.trace_alpha(), 1.0, "replay restores trace")
+	m.tick(0.3)
+	m.replay()
+	check(m.playback_time > 0.0 and not m.can_replay(), true, "replays are limited")
+	m.enter_symbol("-")
+	check(m.mistakes, 0, "judged after whole burst")
+	for i in 4:
+		m.enter_symbol(".")
+	check(m.mistakes, 1, "wrong burst is a mistake")
+	check(m.entered, "", "wrong burst cleared")
+	for symbol in m.expected():
+		m.enter_symbol(symbol)
+	check(m.phase_progress(), Vector2i(2, 3), "burst advances")
+	check(m.replays_left, 1, "replays refill per burst")
+	return true
+
+
 func test_space_navigation() -> bool:
 	state().level_path = "res://data/chapters/epilogue.json"
 	state().level_filter = ""

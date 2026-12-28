@@ -73,7 +73,11 @@ static func relax(step: Dictionary) -> Dictionary:
 			var dot := float(out.get("dot_time", 0.15))
 			var dash := float(out.get("dash_time", dot * 3.0))
 			out["tolerance"] = maxf(float(out.get("tolerance", 0.15)), dash - (dot + dash) / 2.0 + 0.15)
-			out["receive_unit"] = float(out.get("receive_unit", 0.25)) * 1.3
+			out["receive_unit"] = maxf(float(out.get("receive_unit", 0.25)), 0.25) * 1.3
+			out["trace_hold"] = -1.0
+			out["replays"] = -1
+			out["receive_burst"] = 1
+			out["check_whole"] = false
 			out["exposure_rate"] = float(out.get("exposure_rate", 0.6)) * 0.5
 			out["drain"] = float(out.get("drain", 0.3)) * 0.5
 		"power":

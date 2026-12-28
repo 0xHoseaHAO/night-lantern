@@ -24,7 +24,12 @@
       "dot_time": 0.15,
       "dash_time": 0.45,
       "tolerance": 0.15,
-      "receive_unit": 0.25,
+      "receive_level": 1,
+      "receive_unit": 0.2,
+      "trace_hold": 1.5,
+      "replays": 3,
+      "receive_burst": 1,
+      "check_whole": true,
       "max_mistakes": 4,
       "code_table": {
         "1": ".-",

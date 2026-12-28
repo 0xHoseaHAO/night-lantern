@@ -248,8 +248,13 @@
     "3"
    ],
    "send": [],
-   "max_mistakes": 5,
-   "receive_unit": 0.2
+   "max_mistakes": 4,
+   "receive_unit": 0.12,
+   "receive_level": 7,
+   "trace_hold": 0.0,
+   "replays": 1,
+   "receive_burst": 2,
+   "check_whole": true
   },
   {
    "type": "cipher",

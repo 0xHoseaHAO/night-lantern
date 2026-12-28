@@ -410,7 +410,7 @@
    "title": "沪港通报",
    "goal": "抄收香港台电码并回发",
    "receive": [
-    "2"
+    "21"
    ],
    "send": [
     "2",
@@ -418,7 +418,12 @@
     "5"
    ],
    "max_mistakes": 4,
-   "receive_unit": 0.25,
+   "receive_unit": 0.2,
+   "receive_level": 1,
+   "trace_hold": 1.5,
+   "replays": 3,
+   "receive_burst": 1,
+   "check_whole": true,
    "stealth": true
   },
   {
