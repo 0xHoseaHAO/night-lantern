@@ -1,0 +1,95 @@
+{
+ "speakers": {
+  "narrator": {
+   "name": "旁白",
+   "portrait": ""
+  },
+  "courier": {
+   "name": "通信员",
+   "portrait": "res://assets/art/characters/portraits/courier_eighth.png"
+  }
+ },
+ "scenes": {
+  "intro": [
+   {
+    "speaker": "narrator",
+    "card": "ch6_01",
+    "text": "1938年，军委三局在延安盐店子建立通信材料厂，就地取材，自制元器件和电台。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "ch6_02",
+    "text": "通信材料厂用杜梨木做度盘、牛角做旋钮、飞机残骸铝皮做面板和底板。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "ch6_02",
+    "text": "他们装配了由电池和手摇发电机供电的小型电台。"
+   },
+   {
+    "speaker": "courier",
+    "text": "窑洞里的材料有限，我来配齐一部小型电台。"
+   }
+  ],
+  "test": [
+   {
+    "speaker": "courier",
+    "text": "电台装好了，摇动手摇发电机，试一试能不能收到信号。"
+   }
+  ],
+  "show": [
+   {
+    "speaker": "narrator",
+    "card": "ch6_03",
+    "text": "1940年7月，军委三局为庆祝通信材料厂建厂两周年举办通信器材展览。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "ch6_03",
+    "text": "7月7日，毛泽东为通信材料厂题词：“发展创造力，任何困难可以克服，通讯材料的自制就是证明。”"
+   }
+  ],
+  "radio": [
+   {
+    "speaker": "narrator",
+    "card": "ch6_05",
+    "text": "1940年12月30日，延安新华广播电台在王皮湾开始播音，呼号XNCR。这是人民广播事业的开端。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "ch6_06",
+    "text": "电台使用的第一台发射机，是1940年周恩来从苏联带回的苏制发射机，实际发射功率约300瓦。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "ch6_07",
+    "text": "延安缺少汽油，技术人员用烧木炭产生的煤气驱动汽车引擎，带动发电机为广播电台供电，但电压不稳。"
+   },
+   {
+    "speaker": "courier",
+    "text": "我来盯着电压，保证这段广播顺利播出。"
+   }
+  ],
+  "outro": [
+   {
+    "speaker": "narrator",
+    "card": "ch6_09",
+    "text": "1941年，毛泽东为军委三局创办的《通信战士》题词：“你们是科学的千里眼顺风耳”。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "ch6_08",
+    "text": "因机器故障、器材缺乏，延安新华广播电台于1943年春停止播音。1945年8月中旬恢复试播，9月正式恢复播音。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "ch6_04",
+    "text": "到抗战胜利前夕，全军电台约700部，约为抗战初期的20倍。"
+   },
+   {
+    "speaker": "courier",
+    "text": "从窑洞里传出的电波，越传越远了。"
+   }
+  ]
+ }
+}

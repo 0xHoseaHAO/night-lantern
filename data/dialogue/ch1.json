@@ -1,0 +1,142 @@
+{
+ "speakers": {
+  "narrator": {
+   "name": "旁白",
+   "portrait": ""
+  },
+  "courier": {
+   "name": "通信员",
+   "portrait": "res://assets/art/characters/portraits/courier_civil.png"
+  },
+  "li_qiang": {
+   "name": "李强",
+   "portrait": "res://assets/art/characters/portraits/li_qiang.png",
+   "narrated": true
+  },
+  "zhang_shenchuan": {
+   "name": "张沈川",
+   "portrait": "res://assets/art/characters/portraits/zhang_shenchuan.png",
+   "narrated": true
+  },
+  "huang_shangying": {
+   "name": "黄尚英",
+   "portrait": "res://assets/art/characters/portraits/huang_shangying.png",
+   "narrated": true
+  }
+ },
+ "scenes": {
+  "intro": [
+   {
+    "speaker": "narrator",
+    "card": "ch1_01",
+    "text": "1928年秋，周恩来安排李强学习无线电机务、张沈川学习报务，为建立党的秘密电台做准备。"
+   },
+   {
+    "speaker": "li_qiang",
+    "card": "ch1_02",
+    "text": "李强原名曾培洪，学过土木工程。他靠外文书籍自学无线电，自己加工零件。"
+   },
+   {
+    "speaker": "zhang_shenchuan",
+    "card": "ch1_03",
+    "text": "张沈川化名张燕铭进入上海无线电学校学习，成为党的第一位无线电报务员。"
+   },
+   {
+    "speaker": "zhang_shenchuan",
+    "card": "ch1_06",
+    "text": "据张沈川回忆，1929年他离开国民党电台后，按照李强绘制的线路图，先制成了一台收报机。"
+   },
+   {
+    "speaker": "courier",
+    "text": "我来帮忙递零件。线路图上的顺序是：电子管、线圈、电容器，最后接上导线。"
+   }
+  ],
+  "station": [
+   {
+    "speaker": "narrator",
+    "card": "ch1_04",
+    "text": "1929年，李强和张沈川在上海建立党的第一座地下电台。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "ch1_04",
+    "text": "台址设在福康里9号，李强负责机务，张沈川负责报务。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "ch1_05",
+    "text": "李强、张沈川等人自制的第一套收发报机功率只有50瓦，机器笨重，灵敏度也不高。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "ch1_09",
+    "text": "为防止暴露，秘密电台的天线要隐蔽架设。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "ch1_09",
+    "text": "报务员多在邻居入睡后的深夜收发报，以免发报引起电灯闪跳而引人注意。"
+   },
+   {
+    "speaker": "courier",
+    "text": "天黑了，邻居们都睡了。我先把天线藏好。"
+   }
+  ],
+  "hk": [
+   {
+    "speaker": "huang_shangying",
+    "card": "ch1_07",
+    "text": "1929年12月，李强和黄尚英携带电台到香港建台。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "ch1_07",
+    "text": "1930年1月，上海台与香港台按约定的波长、呼号和时间准备首次通报。"
+   },
+   {
+    "speaker": "courier",
+    "text": "约定的时间到了。我来找香港台的呼号。"
+   }
+  ],
+  "send": [
+   {
+    "speaker": "courier",
+    "text": "找到了！先抄下对方的电码，再回发过去。"
+   },
+   {
+    "speaker": "courier",
+    "text": "发报不能一直不停，要分段发，免得引起注意。"
+   }
+  ],
+  "done": [
+   {
+    "speaker": "narrator",
+    "card": "ch1_07",
+    "text": "1930年1月，上海台与香港台首次通报。上海台报务员是张沈川，香港台报务员是黄尚英。"
+   },
+   {
+    "speaker": "courier",
+    "text": "上海和香港，就这样被电波连起来了！"
+   }
+  ],
+  "memorial": [
+   {
+    "speaker": "huang_shangying",
+    "card": "ch1_08",
+    "text": "黄尚英是香港台的报务员。1930年5月他因肺病调回上海，后到杭州治疗，同年病逝，年仅20岁。"
+   }
+  ],
+  "outro": [
+   {
+    "speaker": "zhang_shenchuan",
+    "card": "ch1_03",
+    "text": "1930年12月，张沈川在训练班被捕，始终没有暴露身份。"
+   },
+   {
+    "speaker": "li_qiang",
+    "card": "ch1_02",
+    "text": "李强研制出党的第一批无线电收发报机，1955年当选中国科学院学部委员。"
+   }
+  ]
+ }
+}

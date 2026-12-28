@@ -1,0 +1,30 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/equipment/half_radio.png" id="1_rtxkw"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ol4jb"]
+atlas = ExtResource("1_rtxkw")
+region = Rect2(0, 0, 80, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_afu25"]
+atlas = ExtResource("1_rtxkw")
+region = Rect2(80, 0, 80, 56)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ol4jb")
+}],
+"loop": 1,
+"name": &"off",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_afu25")
+}],
+"loop": 1,
+"name": &"on",
+"speed": 1.0
+}]

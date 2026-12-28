@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/operations/morse/morse_view.gd" id="1"]
+
+[node name="MorseView" type="VBoxContainer"]
+script = ExtResource("1")

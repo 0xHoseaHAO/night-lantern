@@ -1,0 +1,146 @@
+{
+ "speakers": {
+  "narrator": {
+   "name": "旁白",
+   "portrait": ""
+  },
+  "courier": {
+   "name": "通信员",
+   "portrait": "res://assets/art/characters/portraits/courier_pla.png"
+  },
+  "wang_zheng": {
+   "name": "王诤",
+   "portrait": "res://assets/art/characters/portraits/wang_zheng.png",
+   "narrated": true
+  },
+  "li_qiang": {
+   "name": "李强",
+   "portrait": "res://assets/art/characters/portraits/li_qiang.png",
+   "narrated": true
+  },
+  "liu_yin": {
+   "name": "刘寅",
+   "portrait": "res://assets/art/characters/portraits/liu_yin.png",
+   "narrated": true
+  },
+  "shen_yanbing": {
+   "name": "沈雁冰（茅盾）",
+   "portrait": "res://assets/art/characters/portraits/shen_yanbing.png",
+   "narrated": true
+  },
+  "cai_wei": {
+   "name": "蔡威",
+   "portrait": "res://assets/art/characters/portraits/cai_wei.png",
+   "narrated": true
+  },
+  "zeng_xisheng": {
+   "name": "曾希圣",
+   "portrait": "res://assets/art/characters/portraits/zeng_xisheng.png",
+   "narrated": true
+  },
+  "li_bai": {
+   "name": "李白",
+   "portrait": "res://assets/art/characters/portraits/li_bai.png",
+   "narrated": true
+  }
+ },
+ "scenes": {
+  "intro": [
+   {
+    "speaker": "narrator",
+    "card": "epilogue_01",
+    "text": "1949年5月30日，以军委三局主要骨干组成的军委会电信总局在北平正式成立。"
+   },
+   {
+    "speaker": "wang_zheng",
+    "card": "epilogue_01",
+    "text": "王诤任局长，李强、刘寅、王子纲、钟夫翔任副局长。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "epilogue_03",
+    "text": "1949年9月29日通过的《中国人民政治协商会议共同纲领》第三十六条规定，要“改善并发展邮政和电信事业”。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "epilogue_02",
+    "text": "1949年10月1日，中华人民共和国中央人民政府成立。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "epilogue_02",
+    "text": "军委三局和军委会电信总局承担了开国大典的通信保障，电信总局还负责扩音设备和电动升旗装置。"
+   }
+  ],
+  "r1": [
+   {
+    "speaker": "shen_yanbing",
+    "card": "prologue_03",
+    "text": "建党初期，沈雁冰（茅盾）每天把外地寄给中央的信件汇总转交。"
+   }
+  ],
+  "r2": [
+   {
+    "speaker": "li_qiang",
+    "card": "ch1_02",
+    "text": "李强靠外文书籍自学无线电，研制出党的第一批无线电收发报机。"
+   }
+  ],
+  "r3": [
+   {
+    "speaker": "liu_yin",
+    "card": "ch2_05",
+    "text": "1931年1月6日，王诤、刘寅等人在宁都小布架台。"
+   }
+  ],
+  "r4": [
+   {
+    "speaker": "cai_wei",
+    "card": "ch3_06",
+    "text": "蔡威是红四方面军无线电通信和技术侦察的创始人之一。"
+   }
+  ],
+  "r5": [
+   {
+    "speaker": "narrator",
+    "card": "ch4_05",
+    "text": "长征途中，电台器材靠运输员肩挑手抬，电台人员被要求“人在机器在”。"
+   }
+  ],
+  "r6": [
+   {
+    "speaker": "zeng_xisheng",
+    "card": "ch5_02",
+    "text": "曾希圣任军委二局局长，带领二局在长征中侦收和破译敌军电报。"
+   }
+  ],
+  "r7": [
+   {
+    "speaker": "narrator",
+    "card": "ch6_05",
+    "text": "1940年12月30日，延安新华广播电台在王皮湾开始播音，呼号XNCR。"
+   }
+  ],
+  "r8": [
+   {
+    "speaker": "li_bai",
+    "card": "ch7_06",
+    "text": "李白1937年10月赴上海从事秘密电台工作，1949年5月7日牺牲。"
+   }
+  ],
+  "outro": [
+   {
+    "speaker": "courier",
+    "text": "从一封信，到一张通信网。夜路上的灯笼，一直亮着。"
+   },
+   {
+    "speaker": "narrator",
+    "text": "各章史料的来源可在史料图鉴中查看。游戏中的电码、呼号和地图为游戏化演绎。"
+   },
+   {
+    "speaker": "narrator",
+    "text": "《夜路灯笼》 · 《新民主主义革命通信史》课程作业 · 使用 Godot 引擎制作"
+   }
+  ]
+ }
+}

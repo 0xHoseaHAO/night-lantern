@@ -1,0 +1,63 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/characters/sprites/huang_shangying.png" id="1_fi5ee"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_my2r2"]
+atlas = ExtResource("1_fi5ee")
+region = Rect2(0, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gym34"]
+atlas = ExtResource("1_fi5ee")
+region = Rect2(16, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1gpsi"]
+atlas = ExtResource("1_fi5ee")
+region = Rect2(32, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ccnsb"]
+atlas = ExtResource("1_fi5ee")
+region = Rect2(48, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mpcjp"]
+atlas = ExtResource("1_fi5ee")
+region = Rect2(64, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_laoij"]
+atlas = ExtResource("1_fi5ee")
+region = Rect2(80, 0, 16, 24)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_my2r2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gym34")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1gpsi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ccnsb")
+}],
+"loop": 1,
+"name": &"operate",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mpcjp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_laoij")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 6.0
+}]

@@ -1,0 +1,215 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/scenes/ch2_ancestral_hall.png" id="1_x6tnv"]
+[ext_resource type="SpriteFrames" path="res://assets/art/frames/characters_sprites_courier.tres" id="2_e5301"]
+[ext_resource type="SpriteFrames" path="res://assets/art/frames/characters_sprites_wang_zheng.tres" id="3_7l5wc"]
+[ext_resource type="SpriteFrames" path="res://assets/art/frames/characters_sprites_liu_yin.tres" id="4_jln04"]
+[ext_resource type="Texture2D" path="res://assets/art/scenes/desk/ch2_ancestral_hall_desk.png" id="5_egjxb"]
+[ext_resource type="SpriteFrames" path="res://assets/art/frames/equipment_oil_lamp.tres" id="6_lutrk"]
+[ext_resource type="SpriteFrames" path="res://assets/art/frames/equipment_half_radio.tres" id="7_bl45a"]
+[ext_resource type="Texture2D" path="res://assets/art/equipment/headphones.png" id="8_jcai5"]
+[ext_resource type="SpriteFrames" path="res://assets/art/frames/equipment_practice_key.tres" id="9_ck7dx"]
+[ext_resource type="SpriteFrames" path="res://assets/art/frames/equipment_codebook.tres" id="10_bvkpn"]
+[ext_resource type="Texture2D" path="res://assets/art/equipment/paper_pencil.png" id="11_8n1wk"]
+[ext_resource type="Theme" path="res://assets/art/ui/theme.tres" id="12_qb38q"]
+[ext_resource type="Texture2D" path="res://assets/art/ui/tuning_knob.png" id="13_c46r5"]
+[ext_resource type="Texture2D" path="res://assets/art/ui/morse_dot.png" id="14_s6vvd"]
+[ext_resource type="Texture2D" path="res://assets/art/ui/morse_dash.png" id="15_entmn"]
+[ext_resource type="Texture2D" path="res://assets/art/characters/portraits/wang_zheng.png" id="16_v46cw"]
+[ext_resource type="AudioStream" path="res://assets/audio/music/music_calm.ogg" id="17_ofvm3"]
+[ext_resource type="AudioStream" path="res://assets/audio/ambience/radio_static.ogg" id="18_ugdvb"]
+[ext_resource type="Script" path="res://assets/scripts/morse_tone.gd" id="19_ucvli"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u1aed"]
+atlas = ExtResource("13_c46r5")
+region = Rect2(288, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d6qun"]
+atlas = ExtResource("14_s6vvd")
+region = Rect2(8, 0, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4mqhs"]
+atlas = ExtResource("15_entmn")
+region = Rect2(20, 0, 20, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iiwct"]
+atlas = ExtResource("14_s6vvd")
+region = Rect2(8, 0, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sjoxf"]
+atlas = ExtResource("15_entmn")
+region = Rect2(20, 0, 20, 8)
+
+[node name="Ch2Sample" type="Node2D" unique_id=1554651219]
+
+[node name="Background" type="Sprite2D" parent="." unique_id=834964069]
+texture = ExtResource("1_x6tnv")
+centered = false
+
+[node name="Courier" type="AnimatedSprite2D" parent="." unique_id=377664080]
+position = Vector2(70, 155)
+sprite_frames = ExtResource("2_e5301")
+animation = &"operate"
+autoplay = "operate"
+offset = Vector2(0, -12)
+
+[node name="WangZheng" type="AnimatedSprite2D" parent="." unique_id=1123467700]
+position = Vector2(250, 155)
+sprite_frames = ExtResource("3_7l5wc")
+animation = &"idle"
+autoplay = "idle"
+offset = Vector2(0, -12)
+
+[node name="LiuYin" type="AnimatedSprite2D" parent="." unique_id=97493797]
+position = Vector2(272, 155)
+sprite_frames = ExtResource("4_jln04")
+animation = &"idle"
+autoplay = "idle"
+offset = Vector2(0, -12)
+
+[node name="DeskFront" type="Sprite2D" parent="." unique_id=1037555493]
+texture = ExtResource("5_egjxb")
+centered = false
+
+[node name="OilLamp" type="AnimatedSprite2D" parent="." unique_id=893799402]
+position = Vector2(100, 176)
+sprite_frames = ExtResource("6_lutrk")
+animation = &"flicker"
+autoplay = "flicker"
+offset = Vector2(0, -12)
+
+[node name="HalfRadio" type="AnimatedSprite2D" parent="." unique_id=925153263]
+position = Vector2(160, 200)
+sprite_frames = ExtResource("7_bl45a")
+animation = &"on"
+autoplay = "on"
+offset = Vector2(0, -28)
+
+[node name="Headphones" type="Sprite2D" parent="." unique_id=1687779430]
+position = Vector2(216, 170)
+texture = ExtResource("8_jcai5")
+
+[node name="PracticeKey" type="AnimatedSprite2D" parent="." unique_id=805220998]
+position = Vector2(222, 198)
+sprite_frames = ExtResource("9_ck7dx")
+animation = &"up"
+autoplay = "up"
+offset = Vector2(0, -10)
+
+[node name="Codebook" type="AnimatedSprite2D" parent="." unique_id=1756527083]
+position = Vector2(264, 198)
+sprite_frames = ExtResource("10_bvkpn")
+animation = &"open"
+autoplay = "open"
+offset = Vector2(0, -12)
+
+[node name="Paper" type="Sprite2D" parent="." unique_id=275424456]
+position = Vector2(60, 184)
+texture = ExtResource("11_8n1wk")
+
+[node name="UI" type="Control" parent="." unique_id=1278306138]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 480.0
+offset_bottom = 270.0
+theme = ExtResource("12_qb38q")
+
+[node name="Hud" type="PanelContainer" parent="UI" unique_id=769353859]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 4.0
+offset_bottom = 4.0
+
+[node name="@Label@2" type="Label" parent="UI/Hud" unique_id=1694638824]
+layout_mode = 2
+text = "第二章 一部半电台"
+
+[node name="Operation" type="PanelContainer" parent="UI" unique_id=90138682]
+layout_mode = 0
+offset_left = 318.0
+offset_top = 24.0
+offset_right = 318.0
+offset_bottom = 24.0
+
+[node name="@VBoxContainer@3" type="VBoxContainer" parent="UI/Operation" unique_id=600568942]
+layout_mode = 2
+
+[node name="@Label@4" type="Label" parent="UI/Operation/@VBoxContainer@3" unique_id=66959466]
+layout_mode = 2
+text = "侦听：寻找敌军电台"
+
+[node name="@TextureRect@5" type="TextureRect" parent="UI/Operation/@VBoxContainer@3" unique_id=239992943]
+layout_mode = 2
+texture = SubResource("AtlasTexture_u1aed")
+stretch_mode = 3
+
+[node name="@ProgressBar@6" type="ProgressBar" parent="UI/Operation/@VBoxContainer@3" unique_id=881546378]
+custom_minimum_size = Vector2(140, 8)
+layout_mode = 2
+value = 70.0
+show_percentage = false
+
+[node name="@HBoxContainer@7" type="HBoxContainer" parent="UI/Operation/@VBoxContainer@3" unique_id=1985053618]
+layout_mode = 2
+
+[node name="@TextureRect@8" type="TextureRect" parent="UI/Operation/@VBoxContainer@3/@HBoxContainer@7" unique_id=217165173]
+layout_mode = 2
+texture = SubResource("AtlasTexture_d6qun")
+
+[node name="@TextureRect@9" type="TextureRect" parent="UI/Operation/@VBoxContainer@3/@HBoxContainer@7" unique_id=622056870]
+layout_mode = 2
+texture = SubResource("AtlasTexture_4mqhs")
+
+[node name="@TextureRect@10" type="TextureRect" parent="UI/Operation/@VBoxContainer@3/@HBoxContainer@7" unique_id=1540788332]
+layout_mode = 2
+texture = SubResource("AtlasTexture_iiwct")
+
+[node name="@TextureRect@11" type="TextureRect" parent="UI/Operation/@VBoxContainer@3/@HBoxContainer@7" unique_id=709471812]
+layout_mode = 2
+texture = SubResource("AtlasTexture_sjoxf")
+
+[node name="@Button@12" type="Button" parent="UI/Operation/@VBoxContainer@3" unique_id=1952115587]
+layout_mode = 2
+text = "抄收"
+
+[node name="Dialogue" type="PanelContainer" parent="UI" unique_id=764686386]
+custom_minimum_size = Vector2(472, 60)
+layout_mode = 0
+offset_left = 4.0
+offset_top = 206.0
+offset_right = 4.0
+offset_bottom = 206.0
+
+[node name="@HBoxContainer@13" type="HBoxContainer" parent="UI/Dialogue" unique_id=1606822309]
+layout_mode = 2
+
+[node name="@TextureRect@14" type="TextureRect" parent="UI/Dialogue/@HBoxContainer@13" unique_id=709868376]
+layout_mode = 2
+texture = ExtResource("16_v46cw")
+
+[node name="@VBoxContainer@15" type="VBoxContainer" parent="UI/Dialogue/@HBoxContainer@13" unique_id=1185790990]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="@Label@16" type="Label" parent="UI/Dialogue/@HBoxContainer@13/@VBoxContainer@15" unique_id=1681617213]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9647059, 0.76862746, 0.3254902, 1)
+text = "王诤"
+
+[node name="@Label@17" type="Label" parent="UI/Dialogue/@HBoxContainer@13/@VBoxContainer@15" unique_id=1023401949]
+layout_mode = 2
+text = "旁白：这部电台只能收报，不能发报。请在杂音中找到敌军电台。"
+autowrap_mode = 3
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=616941415]
+stream = ExtResource("17_ofvm3")
+bus = &"MusicDuck"
+
+[node name="Static" type="AudioStreamPlayer" parent="." unique_id=2021542224]
+stream = ExtResource("18_ugdvb")
+bus = &"Ambience"
+
+[node name="MorseTone" type="AudioStreamPlayer" parent="." unique_id=1629498252]
+bus = &"SFX"
+script = ExtResource("19_ucvli")

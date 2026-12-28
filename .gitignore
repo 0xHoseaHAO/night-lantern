@@ -1,0 +1,11 @@
+# Godot
+.godot/
+/android/
+
+# Export output
+/build/*
+!/build/.gdignore
+
+# Logs and Python caches
+*.log
+__pycache__/

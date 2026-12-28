@@ -1,0 +1,483 @@
+{
+ "id": "ch5",
+ "title": "第五章 夜路灯笼",
+ "period": "1935",
+ "location": "贵州赤水河、乌江一带",
+ "dialogue": "res://data/dialogue/ch5.json",
+ "music": "res://assets/audio/music/music_tense.ogg",
+ "ambience": "res://assets/audio/ambience/night.ogg",
+ "stage": {
+  "background": "res://assets/art/scenes/ch5_night_camp.png",
+  "fov": 45,
+  "desk": {
+   "x": -0.6,
+   "z": 0.6,
+   "width": 5.6
+  },
+  "blocks": [],
+  "characters": [
+   {
+    "id": "courier",
+    "frames": "res://assets/art/frames/characters_sprites_courier.tres",
+    "pos": [
+     -3.0,
+     0,
+     -0.4
+    ],
+    "anim": "idle",
+    "pixel": 0.07
+   },
+   {
+    "id": "zeng_xisheng",
+    "frames": "res://assets/art/frames/characters_sprites_zeng_xisheng.tres",
+    "pos": [
+     0.9,
+     0,
+     -0.5
+    ],
+    "anim": "idle",
+    "pixel": 0.07
+   },
+   {
+    "id": "cao_xiangren",
+    "frames": "res://assets/art/frames/characters_sprites_cao_xiangren.tres",
+    "pos": [
+     1.8,
+     0,
+     -0.7
+    ],
+    "anim": "idle",
+    "pixel": 0.07
+   },
+   {
+    "id": "zou_bizhao",
+    "frames": "res://assets/art/frames/characters_sprites_zou_bizhao.tres",
+    "pos": [
+     2.6,
+     0,
+     -0.4
+    ],
+    "anim": "idle",
+    "pixel": 0.07,
+    "flip": true
+   }
+  ],
+  "props": [
+   {
+    "id": "lamp",
+    "pos": [
+     -3.0,
+     0,
+     0.3
+    ],
+    "frames": "res://assets/art/frames/equipment_lantern.tres",
+    "anim": "flicker"
+   },
+   {
+    "id": "radio",
+    "pos": [
+     -1.7,
+     0,
+     0.9
+    ],
+    "frames": "res://assets/art/frames/equipment_radio_15w.tres",
+    "anim": "off",
+    "depth": 0.6,
+    "body": "#4a6a45"
+   },
+   {
+    "id": "phones",
+    "pos": [
+     -0.6,
+     0,
+     0.3
+    ],
+    "texture": "res://assets/art/equipment/headphones.png"
+   },
+   {
+    "id": "key",
+    "pos": [
+     -0.4,
+     0,
+     1.05
+    ],
+    "frames": "res://assets/art/frames/equipment_telegraph_key.tres",
+    "anim": "up"
+   },
+   {
+    "id": "book",
+    "pos": [
+     0.4,
+     0,
+     0.95
+    ],
+    "frames": "res://assets/art/frames/equipment_codebook.tres",
+    "anim": "closed"
+   },
+   {
+    "id": "telegram",
+    "pos": [
+     1.1,
+     0,
+     0.5
+    ],
+    "texture": "res://assets/art/equipment/telegram.png"
+   },
+   {
+    "id": "paper",
+    "pos": [
+     1.6,
+     0,
+     1.05
+    ],
+    "texture": "res://assets/art/equipment/paper_pencil.png"
+   }
+  ],
+  "shots": {
+   "wide": {
+    "pos": [
+     0.4,
+     2.6,
+     6.2
+    ],
+    "look": [
+     -0.3,
+     1.4,
+     0.0
+    ]
+   },
+   "work": {
+    "pos": [
+     0.8,
+     2.6,
+     5.4
+    ],
+    "look": [
+     0.9,
+     1.3,
+     0.4
+    ]
+   },
+   "radio": {
+    "pos": [
+     0.4,
+     2.4,
+     4.6
+    ],
+    "look": [
+     0.3,
+     1.3,
+     0.6
+    ]
+   },
+   "key": {
+    "pos": [
+     0.9,
+     2.3,
+     4.6
+    ],
+    "look": [
+     0.8,
+     1.2,
+     0.8
+    ]
+   }
+  },
+  "kind": "tent",
+  "floor": "grass_dark",
+  "path": "clay",
+  "sky": "#222a3a",
+  "ambient": "#7a8aa0",
+  "ambient_energy": 0.55,
+  "sun": 0.25,
+  "lamp": 2.0,
+  "trees": 6,
+  "seed": 5
+ },
+ "code_table": {
+  "1": ".-",
+  "2": "..-",
+  "3": "-.",
+  "4": "-..",
+  "5": ".-.",
+  "6": "-.-"
+ },
+ "key_frames": "res://assets/art/frames/equipment_telegraph_key.tres",
+ "tone": 680,
+ "steps": [
+  {
+   "type": "dialogue",
+   "scene": "intro"
+  },
+  {
+   "type": "dialogue",
+   "scene": "lesson"
+  },
+  {
+   "type": "tuning",
+   "title": "侦收敌台",
+   "goal": "在干扰中找到敌台",
+   "callsign": "敌台",
+   "target": 58,
+   "start": 8,
+   "lock_width": 7,
+   "hear_range": 18,
+   "turn_speed": 22,
+   "time_limit": 60,
+   "max_mistakes": 3,
+   "decoys": [
+    {
+     "frequency": 30,
+     "callsign": "杂台"
+    },
+    {
+     "frequency": 85,
+     "callsign": "商台"
+    }
+   ],
+   "drift": 3,
+   "noise": "res://assets/audio/ambience/interference.ogg"
+  },
+  {
+   "type": "morse",
+   "title": "抄收密电",
+   "goal": "抄下敌台密电",
+   "receive": [
+    "311",
+    "232",
+    "3"
+   ],
+   "send": [],
+   "max_mistakes": 5,
+   "receive_unit": 0.2
+  },
+  {
+   "type": "cipher",
+   "mode": "grid",
+   "title": "破译密电",
+   "goal": "按坐标在密本里找出每个字",
+   "max_mistakes": 3,
+   "book_title": "密本（游戏用）",
+   "columns": 3,
+   "clue": "坐标密本：三位依次是页、行、列。行号减去该页标出的数，小于1时从末行接着数。",
+   "groups": [
+    "311",
+    "232",
+    "321",
+    "111",
+    "323",
+    "331"
+   ],
+   "pages": [
+    {
+     "title": "第1页 行号减1",
+     "entries": {
+      "111": "低",
+      "112": "土",
+      "113": "川",
+      "121": "火",
+      "122": "暗",
+      "123": "上",
+      "131": "路",
+      "132": "明",
+      "133": "星"
+     },
+     "rows": 3,
+     "offset": 1
+    },
+    {
+     "title": "第2页 行号减2",
+     "entries": {
+      "211": "南",
+      "212": "军",
+      "213": "前",
+      "221": "木",
+      "222": "新",
+      "223": "水",
+      "231": "林",
+      "232": "金",
+      "233": "西"
+     },
+     "rows": 3,
+     "offset": 2
+    },
+    {
+     "title": "第3页 行号减1",
+     "entries": {
+      "311": "三",
+      "312": "雷",
+      "313": "来",
+      "321": "袭",
+      "322": "旧",
+      "323": "东",
+      "331": "敌",
+      "332": "高",
+      "333": "小"
+     },
+     "rows": 3,
+     "offset": 1
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "scene": "verify"
+  },
+  {
+   "type": "choice",
+   "title": "复核电文",
+   "goal": "对照两份情报，核实敌军兵力",
+   "rounds": [
+    {
+     "prompt": "第一份说敌军四个团，第二份说六个团并有后续部队。应该怎么做？",
+     "options": [
+      {
+       "id": "a",
+       "label": "直接采用第一份",
+       "icon": "res://assets/art/ui/icons/book.png"
+      },
+      {
+       "id": "b",
+       "label": "继续核实，再上报",
+       "icon": "res://assets/art/ui/icons/check.png"
+      },
+      {
+       "id": "c",
+       "label": "取个中间数",
+       "icon": "res://assets/art/ui/icons/warning.png"
+      }
+     ],
+     "answers": [
+      "b"
+     ],
+     "done": "情报核实无误",
+     "wrong": "情报不能凭猜测"
+    }
+   ],
+   "max_mistakes": 3,
+   "width": 270,
+   "picture": "res://assets/art/equipment/telegram.png",
+   "sfx": "pencil",
+   "success": "情报已经核实"
+  },
+  {
+   "type": "dialogue",
+   "scene": "chishui"
+  },
+  {
+   "type": "map",
+   "title": "研判敌情",
+   "image": "res://assets/art/maps/tactical_ch5.png",
+   "marker": "res://assets/art/maps/markers/enemy.png",
+   "max_mistakes": 3,
+   "places": [
+    {
+     "id": "n",
+     "name": "北路敌军",
+     "x": 160,
+     "y": 25
+    },
+    {
+     "id": "e",
+     "name": "东路敌军",
+     "x": 270,
+     "y": 70
+    },
+    {
+     "id": "w",
+     "name": "西路敌军",
+     "x": 50,
+     "y": 70
+    },
+    {
+     "id": "gap",
+     "name": "南面空隙",
+     "x": 160,
+     "y": 130,
+     "mark": "res://assets/art/maps/markers/ally.png"
+    }
+   ],
+   "targets": [
+    {
+     "place": "n",
+     "prompt": "标出北面的敌军"
+    },
+    {
+     "place": "e",
+     "prompt": "标出东面的敌军"
+    },
+    {
+     "place": "w",
+     "prompt": "标出西面的敌军"
+    },
+    {
+     "place": "gap",
+     "prompt": "找出包围圈的空隙"
+    }
+   ],
+   "connect": false,
+   "success": "找到了包围圈的空隙"
+  },
+  {
+   "type": "dialogue",
+   "scene": "wujiang"
+  },
+  {
+   "type": "choice",
+   "title": "拟发电报",
+   "goal": "按电文格式拟一份电报（虚构）",
+   "rounds": [
+    {
+     "prompt": "格式：收电人、命令内容、署名",
+     "options": [
+      {
+       "id": "sign",
+       "label": "署名：蒋介石",
+       "icon": "res://assets/art/ui/icons/flag.png"
+      },
+      {
+       "id": "to",
+       "label": "收电人：周浑元、吴奇伟部",
+       "icon": "res://assets/art/ui/icons/mail.png"
+      },
+      {
+       "id": "body",
+       "label": "命令：改向另一方向前进",
+       "icon": "res://assets/art/ui/icons/map.png"
+      }
+     ],
+     "answers": [
+      "to",
+      "body",
+      "sign"
+     ],
+     "done": "正确",
+     "wrong": "格式顺序不对"
+    }
+   ],
+   "max_mistakes": 3,
+   "width": 280,
+   "sfx": "pencil",
+   "success": "电报拟好了"
+  },
+  {
+   "type": "morse",
+   "title": "发出电报",
+   "goal": "把拟好的电报发出去",
+   "receive": [],
+   "send": [
+    "26",
+    "13",
+    "45",
+    "2"
+   ],
+   "max_mistakes": 5,
+   "receive_unit": 0.2
+  },
+  {
+   "type": "dialogue",
+   "scene": "outro",
+   "music": "res://assets/audio/music/music_ending.ogg"
+  }
+ ]
+}

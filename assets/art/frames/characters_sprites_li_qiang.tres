@@ -1,0 +1,63 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/characters/sprites/li_qiang.png" id="1_xdtcr"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mkqeo"]
+atlas = ExtResource("1_xdtcr")
+region = Rect2(0, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qa8bu"]
+atlas = ExtResource("1_xdtcr")
+region = Rect2(16, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_regk0"]
+atlas = ExtResource("1_xdtcr")
+region = Rect2(32, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dvjo1"]
+atlas = ExtResource("1_xdtcr")
+region = Rect2(48, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q6ndb"]
+atlas = ExtResource("1_xdtcr")
+region = Rect2(64, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bk5q7"]
+atlas = ExtResource("1_xdtcr")
+region = Rect2(80, 0, 16, 24)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mkqeo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qa8bu")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_regk0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dvjo1")
+}],
+"loop": 1,
+"name": &"operate",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q6ndb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bk5q7")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 6.0
+}]

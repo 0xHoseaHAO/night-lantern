@@ -1,0 +1,63 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/characters/sprites/zou_bizhao.png" id="1_fnvxy"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_772vr"]
+atlas = ExtResource("1_fnvxy")
+region = Rect2(0, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jp5ap"]
+atlas = ExtResource("1_fnvxy")
+region = Rect2(16, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cpiiu"]
+atlas = ExtResource("1_fnvxy")
+region = Rect2(32, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2aa8b"]
+atlas = ExtResource("1_fnvxy")
+region = Rect2(48, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e10yq"]
+atlas = ExtResource("1_fnvxy")
+region = Rect2(64, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rtdfj"]
+atlas = ExtResource("1_fnvxy")
+region = Rect2(80, 0, 16, 24)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_772vr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jp5ap")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cpiiu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2aa8b")
+}],
+"loop": 1,
+"name": &"operate",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e10yq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rtdfj")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 6.0
+}]

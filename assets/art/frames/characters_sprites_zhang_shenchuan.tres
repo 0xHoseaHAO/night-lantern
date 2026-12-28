@@ -1,0 +1,63 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/characters/sprites/zhang_shenchuan.png" id="1_fmmuh"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f5huo"]
+atlas = ExtResource("1_fmmuh")
+region = Rect2(0, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ssdgs"]
+atlas = ExtResource("1_fmmuh")
+region = Rect2(16, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kew8a"]
+atlas = ExtResource("1_fmmuh")
+region = Rect2(32, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xqnly"]
+atlas = ExtResource("1_fmmuh")
+region = Rect2(48, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ysk72"]
+atlas = ExtResource("1_fmmuh")
+region = Rect2(64, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_we6cs"]
+atlas = ExtResource("1_fmmuh")
+region = Rect2(80, 0, 16, 24)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f5huo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ssdgs")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kew8a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xqnly")
+}],
+"loop": 1,
+"name": &"operate",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ysk72")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_we6cs")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 6.0
+}]

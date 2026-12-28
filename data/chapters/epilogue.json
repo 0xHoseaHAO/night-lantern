@@ -1,0 +1,580 @@
+{
+ "id": "epilogue",
+ "title": "尾声 电波不息",
+ "period": "1949",
+ "location": "北京",
+ "dialogue": "res://data/dialogue/epilogue.json",
+ "music": "res://assets/audio/music/music_ending.ogg",
+ "ambience": "",
+ "stage": {
+  "kind": "vista",
+  "background": "res://assets/art/scenes/epilogue.png",
+  "fov": 50,
+  "width": 22,
+  "crop": 270,
+  "base": -4.7,
+  "floor_depth": 10,
+  "floor_z": 3.5,
+  "blocks": [],
+  "characters": [
+   {
+    "id": "courier",
+    "frames": "res://assets/art/frames/characters_sprites_courier_pla.tres",
+    "pos": [
+     -1.6,
+     0,
+     0.5
+    ],
+    "anim": "idle",
+    "pixel": 0.07
+   },
+   {
+    "id": "wang_zheng",
+    "frames": "res://assets/art/frames/characters_sprites_wang_zheng.tres",
+    "pos": [
+     0.6,
+     0,
+     0.0
+    ],
+    "anim": "idle",
+    "pixel": 0.07
+   },
+   {
+    "id": "li_qiang",
+    "frames": "res://assets/art/frames/characters_sprites_li_qiang.tres",
+    "pos": [
+     1.6,
+     0,
+     -0.2
+    ],
+    "anim": "idle",
+    "pixel": 0.07
+   },
+   {
+    "id": "liu_yin",
+    "frames": "res://assets/art/frames/characters_sprites_liu_yin.tres",
+    "pos": [
+     2.6,
+     0,
+     0.0
+    ],
+    "anim": "idle",
+    "pixel": 0.07
+   }
+  ],
+  "props": [],
+  "shots": {
+   "wide": {
+    "pos": [
+     0.4,
+     1.2,
+     6.5
+    ],
+    "look": [
+     0.4,
+     1.0,
+     0.0
+    ]
+   }
+  },
+  "floor": "grass",
+  "sky": "#222a3a",
+  "sun": 0.8
+ },
+ "code_table": {
+  "1": ".-",
+  "2": "..-",
+  "3": "-.",
+  "4": "-..",
+  "5": ".-.",
+  "6": "-.-"
+ },
+ "key_frames": "res://assets/art/frames/equipment_telegraph_key.tres",
+ "stages": {
+  "r1": {
+   "kind": "vista",
+   "background": "res://assets/art/scenes/prologue_editorial.png",
+   "fov": 50,
+   "width": 22,
+   "crop": 150,
+   "base": -1.0,
+   "floor_depth": 10,
+   "floor_z": 3.5,
+   "blocks": [
+    {
+     "size": [
+      2.6,
+      0.6,
+      1.2
+     ],
+     "pos": [
+      0,
+      0.3,
+      0.2
+     ],
+     "texture": "wood_dark"
+    }
+   ],
+   "characters": [],
+   "props": [
+    {
+     "id": "item",
+     "pos": [
+      0,
+      0.6,
+      0.5
+     ],
+     "texture": "res://assets/art/equipment/double_envelope.png",
+     "ground": true,
+     "pixel": 0.025
+    }
+   ],
+   "shots": {
+    "wide": {
+     "pos": [
+      0,
+      1.5,
+      6.5
+     ],
+     "look": [
+      0,
+      1.5,
+      0.0
+     ]
+    }
+   },
+   "floor": "night"
+  },
+  "r2": {
+   "kind": "vista",
+   "background": "res://assets/art/scenes/ch1_shikumen.png",
+   "fov": 50,
+   "width": 22,
+   "crop": 150,
+   "base": -1.0,
+   "floor_depth": 10,
+   "floor_z": 3.5,
+   "blocks": [
+    {
+     "size": [
+      2.6,
+      0.6,
+      1.2
+     ],
+     "pos": [
+      0,
+      0.3,
+      0.2
+     ],
+     "texture": "wood_dark"
+    }
+   ],
+   "characters": [],
+   "props": [
+    {
+     "id": "item",
+     "pos": [
+      0,
+      0.6,
+      0.5
+     ],
+     "frames": "res://assets/art/frames/equipment_transmitter_50w.tres",
+     "anim": "on",
+     "ground": true,
+     "pixel": 0.025
+    }
+   ],
+   "shots": {
+    "wide": {
+     "pos": [
+      0,
+      1.5,
+      6.5
+     ],
+     "look": [
+      0,
+      1.5,
+      0.0
+     ]
+    }
+   },
+   "floor": "night"
+  },
+  "r3": {
+   "kind": "vista",
+   "background": "res://assets/art/scenes/ch2_ancestral_hall.png",
+   "fov": 50,
+   "width": 22,
+   "crop": 150,
+   "base": -1.0,
+   "floor_depth": 10,
+   "floor_z": 3.5,
+   "blocks": [
+    {
+     "size": [
+      2.6,
+      0.6,
+      1.2
+     ],
+     "pos": [
+      0,
+      0.3,
+      0.2
+     ],
+     "texture": "wood_dark"
+    }
+   ],
+   "characters": [],
+   "props": [
+    {
+     "id": "item",
+     "pos": [
+      0,
+      0.6,
+      0.5
+     ],
+     "frames": "res://assets/art/frames/equipment_half_radio.tres",
+     "anim": "on",
+     "ground": true,
+     "pixel": 0.025
+    }
+   ],
+   "shots": {
+    "wide": {
+     "pos": [
+      0,
+      1.5,
+      6.5
+     ],
+     "look": [
+      0,
+      1.5,
+      0.0
+     ]
+    }
+   },
+   "floor": "night"
+  },
+  "r4": {
+   "kind": "vista",
+   "background": "res://assets/art/scenes/ch3_soviet_station.png",
+   "fov": 50,
+   "width": 22,
+   "crop": 150,
+   "base": -1.0,
+   "floor_depth": 10,
+   "floor_z": 3.5,
+   "blocks": [
+    {
+     "size": [
+      2.6,
+      0.6,
+      1.2
+     ],
+     "pos": [
+      0,
+      0.3,
+      0.2
+     ],
+     "texture": "wood_dark"
+    }
+   ],
+   "characters": [],
+   "props": [
+    {
+     "id": "item",
+     "pos": [
+      0,
+      0.6,
+      0.5
+     ],
+     "frames": "res://assets/art/frames/equipment_radio_100w.tres",
+     "anim": "on",
+     "ground": true,
+     "pixel": 0.025
+    }
+   ],
+   "shots": {
+    "wide": {
+     "pos": [
+      0,
+      1.5,
+      6.5
+     ],
+     "look": [
+      0,
+      1.5,
+      0.0
+     ]
+    }
+   },
+   "floor": "night"
+  },
+  "r5": {
+   "kind": "vista",
+   "background": "res://assets/art/scenes/ch4_mountain_road.png",
+   "fov": 50,
+   "width": 22,
+   "crop": 150,
+   "base": -1.0,
+   "floor_depth": 10,
+   "floor_z": 3.5,
+   "blocks": [
+    {
+     "size": [
+      2.6,
+      0.6,
+      1.2
+     ],
+     "pos": [
+      0,
+      0.3,
+      0.2
+     ],
+     "texture": "wood_dark"
+    }
+   ],
+   "characters": [],
+   "props": [
+    {
+     "id": "item",
+     "pos": [
+      0,
+      0.6,
+      0.5
+     ],
+     "frames": "res://assets/art/frames/equipment_radio_15w.tres",
+     "anim": "on",
+     "ground": true,
+     "pixel": 0.025
+    }
+   ],
+   "shots": {
+    "wide": {
+     "pos": [
+      0,
+      1.5,
+      6.5
+     ],
+     "look": [
+      0,
+      1.5,
+      0.0
+     ]
+    }
+   },
+   "floor": "night"
+  },
+  "r6": {
+   "kind": "vista",
+   "background": "res://assets/art/scenes/ch5_night_camp.png",
+   "fov": 50,
+   "width": 22,
+   "crop": 150,
+   "base": -1.0,
+   "floor_depth": 10,
+   "floor_z": 3.5,
+   "blocks": [
+    {
+     "size": [
+      2.6,
+      0.6,
+      1.2
+     ],
+     "pos": [
+      0,
+      0.3,
+      0.2
+     ],
+     "texture": "wood_dark"
+    }
+   ],
+   "characters": [],
+   "props": [
+    {
+     "id": "item",
+     "pos": [
+      0,
+      0.6,
+      0.5
+     ],
+     "frames": "res://assets/art/frames/equipment_lantern.tres",
+     "anim": "flicker",
+     "ground": true,
+     "pixel": 0.025
+    }
+   ],
+   "shots": {
+    "wide": {
+     "pos": [
+      0,
+      1.5,
+      6.5
+     ],
+     "look": [
+      0,
+      1.5,
+      0.0
+     ]
+    }
+   },
+   "floor": "night"
+  },
+  "r7": {
+   "kind": "vista",
+   "background": "res://assets/art/scenes/ch6_cave.png",
+   "fov": 50,
+   "width": 22,
+   "crop": 150,
+   "base": -1.0,
+   "floor_depth": 10,
+   "floor_z": 3.5,
+   "blocks": [
+    {
+     "size": [
+      2.6,
+      0.6,
+      1.2
+     ],
+     "pos": [
+      0,
+      0.3,
+      0.2
+     ],
+     "texture": "wood_dark"
+    }
+   ],
+   "characters": [],
+   "props": [
+    {
+     "id": "item",
+     "pos": [
+      0,
+      0.6,
+      0.5
+     ],
+     "frames": "res://assets/art/frames/equipment_broadcast_transmitter.tres",
+     "anim": "on",
+     "ground": true,
+     "pixel": 0.025
+    }
+   ],
+   "shots": {
+    "wide": {
+     "pos": [
+      0,
+      1.5,
+      6.5
+     ],
+     "look": [
+      0,
+      1.5,
+      0.0
+     ]
+    }
+   },
+   "floor": "night"
+  },
+  "r8": {
+   "kind": "vista",
+   "background": "res://assets/art/scenes/memorial.png",
+   "fov": 50,
+   "width": 22,
+   "crop": 270,
+   "base": -3.2,
+   "floor_depth": 10,
+   "floor_z": 3.5,
+   "blocks": [],
+   "characters": [
+    {
+     "id": "li_bai",
+     "frames": "res://assets/art/frames/characters_sprites_li_bai.tres",
+     "pos": [
+      -1.8,
+      0,
+      -0.5
+     ],
+     "anim": "idle",
+     "pixel": 0.06
+    }
+   ],
+   "props": [],
+   "shots": {
+    "wide": {
+     "pos": [
+      0,
+      1.5,
+      6.5
+     ],
+     "look": [
+      0,
+      1.5,
+      0.0
+     ]
+    }
+   },
+   "sky": "#16141a",
+   "ambient_energy": 0.4,
+   "sun": 0.2
+  }
+ },
+ "steps": [
+  {
+   "type": "dialogue",
+   "scene": "intro"
+  },
+  {
+   "type": "dialogue",
+   "scene": "r1",
+   "stage": "r1",
+   "place": "回顾"
+  },
+  {
+   "type": "dialogue",
+   "scene": "r2",
+   "stage": "r2",
+   "place": "回顾"
+  },
+  {
+   "type": "dialogue",
+   "scene": "r3",
+   "stage": "r3",
+   "place": "回顾"
+  },
+  {
+   "type": "dialogue",
+   "scene": "r4",
+   "stage": "r4",
+   "place": "回顾"
+  },
+  {
+   "type": "dialogue",
+   "scene": "r5",
+   "stage": "r5",
+   "place": "回顾"
+  },
+  {
+   "type": "dialogue",
+   "scene": "r6",
+   "stage": "r6",
+   "place": "回顾"
+  },
+  {
+   "type": "dialogue",
+   "scene": "r7",
+   "stage": "r7",
+   "place": "回顾"
+  },
+  {
+   "type": "dialogue",
+   "scene": "r8",
+   "stage": "r8",
+   "place": "回顾"
+  },
+  {
+   "type": "dialogue",
+   "scene": "outro",
+   "stage": "main"
+  }
+ ]
+}

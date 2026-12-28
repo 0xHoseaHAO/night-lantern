@@ -1,0 +1,54 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/ui/cipher_cell.png" id="1_dscme"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ueejt"]
+atlas = ExtResource("1_dscme")
+region = Rect2(0, 0, 20, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f6gew"]
+atlas = ExtResource("1_dscme")
+region = Rect2(40, 0, 20, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q22mt"]
+atlas = ExtResource("1_dscme")
+region = Rect2(20, 0, 20, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fcb0m"]
+atlas = ExtResource("1_dscme")
+region = Rect2(60, 0, 20, 20)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ueejt")
+}],
+"loop": 1,
+"name": &"empty",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f6gew")
+}],
+"loop": 1,
+"name": &"filled",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q22mt")
+}],
+"loop": 1,
+"name": &"focus",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fcb0m")
+}],
+"loop": 1,
+"name": &"wrong",
+"speed": 1.0
+}]

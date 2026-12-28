@@ -1,0 +1,30 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/equipment/radio_100w.png" id="1_3d1wk"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u5r0q"]
+atlas = ExtResource("1_3d1wk")
+region = Rect2(0, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q2lr8"]
+atlas = ExtResource("1_3d1wk")
+region = Rect2(96, 0, 96, 64)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u5r0q")
+}],
+"loop": 1,
+"name": &"off",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q2lr8")
+}],
+"loop": 1,
+"name": &"on",
+"speed": 1.0
+}]

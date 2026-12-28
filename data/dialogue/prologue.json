@@ -1,0 +1,123 @@
+{
+ "speakers": {
+  "narrator": {
+   "name": "旁白",
+   "portrait": ""
+  },
+  "courier": {
+   "name": "通信员",
+   "portrait": "res://assets/art/characters/portraits/courier_civil.png"
+  },
+  "shen_yanbing": {
+   "name": "沈雁冰（茅盾）",
+   "portrait": "res://assets/art/characters/portraits/shen_yanbing.png",
+   "narrated": true
+  }
+ },
+ "scenes": {
+  "intro": [
+   {
+    "speaker": "narrator",
+    "card": "prologue_01",
+    "text": "中国的新民主主义革命从1919年五四运动开始。1949年中华人民共和国成立，标志着新民主主义革命基本胜利。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "prologue_02",
+    "text": "1921年7月23日，中国共产党第一次全国代表大会在上海开幕。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "prologue_02",
+    "text": "建党初期，党的文件和刊物主要靠邮局寄送，常遭当局检查。"
+   },
+   {
+    "speaker": "courier",
+    "text": "我是一名年轻的通信员。今天要帮着分拣这一叠来信。"
+   }
+  ],
+  "shen": [
+   {
+    "speaker": "shen_yanbing",
+    "card": "prologue_03",
+    "text": "沈雁冰（茅盾）在商务印书馆编辑《小说月报》时，被派为直属中央的联络员。"
+   },
+   {
+    "speaker": "shen_yanbing",
+    "card": "prologue_03",
+    "text": "他每天把外地寄给中央的信件汇总转交，并接待来上海找中央的人。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "prologue_05",
+    "text": "寄送文件时常在信封里再套一个信封。外封写公开的地址和受托人姓名，内封写实际收信人，有时也用代号。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "prologue_04",
+    "text": "据茅盾回忆，外地寄给中央的信件都寄给他，外封面写他的名字，内封写“钟英”。“钟英”是“中央”的谐音。"
+   },
+   {
+    "speaker": "courier",
+    "text": "记住了：外封写沈雁冰，内封写“钟英”的，就是要转交中央的信。"
+   }
+  ],
+  "office": [
+   {
+    "speaker": "narrator",
+    "card": "prologue_06",
+    "text": "1925年中共四大之后，中央组织部设立交通处。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "prologue_06",
+    "text": "同年4月，中央发出第二十八号通告，要求建立健全党内交通，并把传播党的印刷物比作人身上的血脉。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "prologue_07",
+    "text": "1927年8月7日，八七会议决定建立全国的秘密交通机关。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "prologue_07",
+    "text": "8月21日，中央发出第三号通告，部署中央通省、省通县、县通乡的全国交通网。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "prologue_09",
+    "text": "秘密交通线沿途设有中转或接头的交通站，常以药店、杂货店等店铺作掩护，也有以家庭作掩护的。"
+   },
+   {
+    "speaker": "courier",
+    "text": "路上有检查。我得沿着交通站走，绕开检查站。"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "narrator",
+    "card": "prologue_08",
+    "text": "到1928年底，连接中央与地方的秘密交通线初步形成。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "prologue_08",
+    "text": "上海至天津、北平是北方线，上海至汉口是长江线，上海至广州是南方线。"
+   },
+   {
+    "speaker": "courier",
+    "text": "我来把这几封信分到各自的交通线上。"
+   }
+  ],
+  "outro": [
+   {
+    "speaker": "courier",
+    "text": "一封封信件，把各地的同志连在了一起。"
+   },
+   {
+    "speaker": "courier",
+    "text": "要是消息能传得更快、更远就好了。"
+   }
+  ]
+ }
+}

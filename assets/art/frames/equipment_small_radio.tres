@@ -1,0 +1,30 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/equipment/small_radio.png" id="1_ipk2l"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ik55c"]
+atlas = ExtResource("1_ipk2l")
+region = Rect2(0, 0, 64, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fcup3"]
+atlas = ExtResource("1_ipk2l")
+region = Rect2(64, 0, 64, 48)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ik55c")
+}],
+"loop": 1,
+"name": &"off",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fcup3")
+}],
+"loop": 1,
+"name": &"on",
+"speed": 1.0
+}]

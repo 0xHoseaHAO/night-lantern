@@ -1,0 +1,54 @@
+{
+  "speakers": {
+    "narrator": { "name": "旁白", "portrait": "" },
+    "courier": { "name": "通信员", "portrait": "res://assets/art/characters/portraits/courier.png" },
+    "wang_zheng": { "name": "王诤", "portrait": "res://assets/art/characters/portraits/wang_zheng.png", "narrated": true },
+    "liu_yin": { "name": "刘寅", "portrait": "res://assets/art/characters/portraits/liu_yin.png", "narrated": true },
+    "feng_wenbin": { "name": "冯文彬", "portrait": "res://assets/art/characters/portraits/feng_wenbin.png", "narrated": true }
+  },
+  "scenes": {
+    "intro": [
+      { "speaker": "narrator", "card": "ch2_01", "text": "在有电台之前，红军主要靠司号、旗语、哨音和通信员骑马或徒步传递消息，只有少量电话。" },
+      { "speaker": "courier", "text": "我是一名通信员。以前送一封急信，常常要跑上一整天。" },
+      { "speaker": "narrator", "card": "ch2_02", "text": "1930年12月30日，红一方面军在龙冈歼灭国民党军第18师主力，缴获一部15瓦电台。" },
+      { "speaker": "narrator", "card": "ch2_02", "text": "电台的发报部分已经损坏，只能收报。" },
+      { "speaker": "narrator", "card": "ch2_03", "text": "1931年1月3日，红军在东韶战斗中又缴获一部完整的电台。红军从此有了“一部半电台”。" }
+    ],
+    "xiaobu": [
+      { "speaker": "wang_zheng", "card": "ch2_05", "text": "1931年1月6日，王诤、刘寅等人在宁都小布架台。" },
+      { "speaker": "courier", "text": "我也来帮忙。先转动旋钮，在杂音里找到中央社的新闻电讯。" }
+    ],
+    "after_news": [
+      { "speaker": "liu_yin", "card": "ch2_05", "text": "电台收到了国民党中央社的新闻电讯。" },
+      { "speaker": "courier", "text": "原来隔着这么远，也能听见外面的消息！" }
+    ],
+    "team": [
+      { "speaker": "narrator", "card": "ch2_06", "text": "1931年1月，红军第一支无线电队在宁都小布成立。" },
+      { "speaker": "wang_zheng", "card": "ch2_06", "text": "王诤任队长。" },
+      { "speaker": "feng_wenbin", "card": "ch2_06", "text": "冯文彬任政委。" },
+      { "speaker": "narrator", "card": "ch2_09", "text": "1931年1月28日，朱德、毛泽东签发选调学员学习无线电的命令。" },
+      { "speaker": "narrator", "card": "ch2_09", "text": "2月，第一期训练班在小布开学，有报务学员12人，另有机务学员数人，由王诤等任教，学期4个月。" },
+      { "speaker": "narrator", "card": "ch2_10", "text": "训练班电键不够用，曾请铁匠打了几把土造电键，学员们还用左手大拇指当电键练习发报。" },
+      { "speaker": "courier", "text": "轮到我练习了。短按是点，长按是划，手要稳。" }
+    ],
+    "intercept": [
+      { "speaker": "narrator", "card": "ch2_04", "text": "这部只能收报的电台被用来抄收新闻和侦听敌军动向。" },
+      { "speaker": "narrator", "card": "ch2_11", "text": "1931年5月中旬，红军电台继续侦听敌军动向。" },
+      { "speaker": "courier", "text": "附近有好几个信号。我得找到敌军第28师的电台。" }
+    ],
+    "decode": [
+      { "speaker": "narrator", "card": "ch2_11", "text": "红军电台侦听到国民党军第28师与吉安留守处的明码联络。" },
+      { "speaker": "courier", "text": "是明码！对照电码本，把这几组数字换成字。" }
+    ],
+    "map": [
+      { "speaker": "narrator", "card": "ch2_11", "text": "据王诤回忆，电文是：“我们现在驻富田，明晨出发。”" },
+      { "speaker": "courier", "text": "从这次联络得知，敌军将开往东固。我把他们的驻地和去向标到地图上。" }
+    ],
+    "outro": [
+      { "speaker": "narrator", "card": "ch2_11", "text": "红军据此部署，于5月16日取得第二次反“围剿”首战胜利。" },
+      { "speaker": "courier", "text": "一部只能收报的电台，也能帮部队看清敌情。" },
+      { "speaker": "wang_zheng", "card": "ch2_07", "text": "据转述，毛泽东评价王诤“是我军通信工作的开山鼻祖”。" },
+      { "speaker": "narrator", "card": "ch2_04", "text": "这部半部电台现陈列在中国人民革命军事博物馆。" }
+    ]
+  }
+}

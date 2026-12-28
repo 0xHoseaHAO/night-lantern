@@ -1,0 +1,63 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/characters/sprites/cai_wei.png" id="1_ekja6"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ypdci"]
+atlas = ExtResource("1_ekja6")
+region = Rect2(0, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r8cgu"]
+atlas = ExtResource("1_ekja6")
+region = Rect2(16, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dog8j"]
+atlas = ExtResource("1_ekja6")
+region = Rect2(32, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2v3o4"]
+atlas = ExtResource("1_ekja6")
+region = Rect2(48, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_20wgi"]
+atlas = ExtResource("1_ekja6")
+region = Rect2(64, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q8ff8"]
+atlas = ExtResource("1_ekja6")
+region = Rect2(80, 0, 16, 24)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ypdci")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r8cgu")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dog8j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2v3o4")
+}],
+"loop": 1,
+"name": &"operate",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_20wgi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q8ff8")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 6.0
+}]

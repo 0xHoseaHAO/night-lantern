@@ -1,0 +1,63 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/characters/sprites/feng_wenbin.png" id="1_lc4gf"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u03qy"]
+atlas = ExtResource("1_lc4gf")
+region = Rect2(0, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s7ga4"]
+atlas = ExtResource("1_lc4gf")
+region = Rect2(16, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0fbbb"]
+atlas = ExtResource("1_lc4gf")
+region = Rect2(32, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3u5ag"]
+atlas = ExtResource("1_lc4gf")
+region = Rect2(48, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a1xnc"]
+atlas = ExtResource("1_lc4gf")
+region = Rect2(64, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xyhye"]
+atlas = ExtResource("1_lc4gf")
+region = Rect2(80, 0, 16, 24)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u03qy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s7ga4")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0fbbb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3u5ag")
+}],
+"loop": 1,
+"name": &"operate",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a1xnc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xyhye")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 6.0
+}]

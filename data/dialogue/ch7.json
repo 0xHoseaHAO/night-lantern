@@ -1,0 +1,115 @@
+{
+ "speakers": {
+  "narrator": {
+   "name": "旁白",
+   "portrait": ""
+  },
+  "courier": {
+   "name": "通信员",
+   "portrait": "res://assets/art/characters/portraits/courier_pla.png"
+  },
+  "li_bai": {
+   "name": "李白",
+   "portrait": "res://assets/art/characters/portraits/li_bai.png",
+   "narrated": true
+  }
+ },
+ "scenes": {
+  "intro": [
+   {
+    "speaker": "narrator",
+    "card": "ch7_01",
+    "text": "辽沈、淮海、平津三大战役从1948年9月12日持续到1949年1月31日。中共中央、中央军委在西柏坡指挥。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "ch7_02",
+    "text": "中共中央、中央军委在西柏坡通过电报指挥前线作战。战事紧张时，中共中央平均每个月收发电报达140万字。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "ch7_03",
+    "text": "西柏坡时期，军委三局先驻通家口，后迁至郜家庄，负责通信联络。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "ch7_03",
+    "text": "中共中央、中央军委与各解放区、野战军的无线电联络，许多都靠三局的电台完成。"
+   },
+   {
+    "speaker": "courier",
+    "text": "桌上堆满了各个方向的电报，我得先分清轻重缓急。"
+   }
+  ],
+  "grade": [
+   {
+    "speaker": "narrator",
+    "card": "ch7_04",
+    "text": "从1942年初起，电报的等级和密级用字母“A”统一标示，“AAAA”是特急绝密电报。解放战争时期沿用这一办法。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "ch7_05",
+    "text": "为防止敌人破译，电台按密级分为绝密电台、半秘密电台和公开电台。"
+   },
+   {
+    "speaker": "courier",
+    "text": "标着AAAA的特急绝密电报要最先发出。"
+   }
+  ],
+  "check": [
+   {
+    "speaker": "courier",
+    "text": "发出之前，再把电文核对一遍。"
+   }
+  ],
+  "done": [
+   {
+    "speaker": "narrator",
+    "card": "ch7_02",
+    "text": "据回忆，周恩来说过：“我们这个指挥部可能是世界上最小的指挥部，"
+   },
+   {
+    "speaker": "narrator",
+    "card": "ch7_02",
+    "text": "我们一不发人，二不发枪，三不发粮，就是天天发电报，就把国民党打败了！”"
+   },
+   {
+    "speaker": "courier",
+    "text": "一份份电报，把西柏坡和前线紧紧连在一起。"
+   }
+  ],
+  "memorial": [
+   {
+    "speaker": "li_bai",
+    "card": "ch7_06",
+    "text": "李白原名李华初，1925年入党，参加过长征。1937年10月赴上海从事秘密电台工作。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "ch7_08",
+    "text": "1939年，党组织安排裘慧英与李白假扮夫妻掩护电台。1940年，两人经组织批准结为夫妻。"
+   },
+   {
+    "speaker": "li_bai",
+    "card": "ch7_07",
+    "text": "1948年12月30日凌晨，李白在上海黄渡路的秘密电台与西柏坡一带的中央情报部电台联络。"
+   },
+   {
+    "speaker": "li_bai",
+    "card": "ch7_07",
+    "text": "被捕前，他发出了“再见”的信号。"
+   },
+   {
+    "speaker": "li_bai",
+    "card": "ch7_06",
+    "text": "1949年5月7日，李白牺牲。"
+   },
+   {
+    "speaker": "li_bai",
+    "card": "ch7_06",
+    "text": "据裘慧英回忆，李白说过：“天快亮了，我们的希望要实现了。”"
+   }
+  ]
+ }
+}

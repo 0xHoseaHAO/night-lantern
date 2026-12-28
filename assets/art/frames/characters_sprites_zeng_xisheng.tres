@@ -1,0 +1,63 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/characters/sprites/zeng_xisheng.png" id="1_pl8ja"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f7k07"]
+atlas = ExtResource("1_pl8ja")
+region = Rect2(0, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7bo3p"]
+atlas = ExtResource("1_pl8ja")
+region = Rect2(16, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gsiio"]
+atlas = ExtResource("1_pl8ja")
+region = Rect2(32, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1o4kf"]
+atlas = ExtResource("1_pl8ja")
+region = Rect2(48, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m0hqy"]
+atlas = ExtResource("1_pl8ja")
+region = Rect2(64, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f5noe"]
+atlas = ExtResource("1_pl8ja")
+region = Rect2(80, 0, 16, 24)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f7k07")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7bo3p")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gsiio")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1o4kf")
+}],
+"loop": 1,
+"name": &"operate",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m0hqy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f5noe")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 6.0
+}]

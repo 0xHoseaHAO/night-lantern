@@ -1,0 +1,25 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/equipment/oil_lamp.png" id="1_g4mk3"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e3obd"]
+atlas = ExtResource("1_g4mk3")
+region = Rect2(0, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_162pk"]
+atlas = ExtResource("1_g4mk3")
+region = Rect2(16, 0, 16, 24)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e3obd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_162pk")
+}],
+"loop": 1,
+"name": &"flicker",
+"speed": 4.0
+}]

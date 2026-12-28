@@ -1,0 +1,30 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/equipment/telegraph_key.png" id="1_ud22t"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wg1wt"]
+atlas = ExtResource("1_ud22t")
+region = Rect2(32, 0, 32, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_saoqg"]
+atlas = ExtResource("1_ud22t")
+region = Rect2(0, 0, 32, 20)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wg1wt")
+}],
+"loop": 1,
+"name": &"down",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_saoqg")
+}],
+"loop": 1,
+"name": &"up",
+"speed": 1.0
+}]

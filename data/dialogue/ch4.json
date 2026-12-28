@@ -1,0 +1,109 @@
+{
+ "speakers": {
+  "narrator": {
+   "name": "旁白",
+   "portrait": ""
+  },
+  "courier": {
+   "name": "通信员",
+   "portrait": "res://assets/art/characters/portraits/courier.png"
+  },
+  "wang_zheng": {
+   "name": "王诤",
+   "portrait": "res://assets/art/characters/portraits/wang_zheng.png",
+   "narrated": true
+  }
+ },
+ "scenes": {
+  "intro": [
+   {
+    "speaker": "narrator",
+    "card": "ch4_01",
+    "text": "1934年10月中旬，中共中央、中革军委率中央红军主力开始长征。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "ch4_10",
+    "text": "中央红军长征出发时携带14部电台，其中5部配属总部。"
+   },
+   {
+    "speaker": "wang_zheng",
+    "card": "ch4_02",
+    "text": "长征初期，中革军委三局负责无线电联络，局长王诤，政委伍云甫。"
+   },
+   {
+    "speaker": "courier",
+    "text": "山路难走，电台一刻也不能断。"
+   }
+  ],
+  "relay": [
+   {
+    "speaker": "narrator",
+    "card": "ch4_03",
+    "text": "总部的无线电第一、第六分队分成两个梯队交替前进。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "ch4_03",
+    "text": "一个分队行军时，另一个分队留下工作，使总部一般总有一部电台在值守。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "ch4_04",
+    "text": "罗若遐（岳夏）是无线电第一分队队长，长征初期率第一分队与第六分队交替前进。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "ch4_07",
+    "text": "据红一军团无线电队政委杜平回忆，该队电台配有6个蓄电池，每个重60斤。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "ch4_08",
+    "text": "电台配有充电机，需要汽油等油料带动。长征中汽油和润滑油补给困难。"
+   },
+   {
+    "speaker": "courier",
+    "text": "我来安排两支分队轮换。没电的分队要先充电。"
+   }
+  ],
+  "carry": [
+   {
+    "speaker": "narrator",
+    "card": "ch4_05",
+    "text": "电台器材靠运输员肩挑手抬，部队沿途为无线电队收集汽油和电池。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "ch4_05",
+    "text": "老红军秦华礼回忆，电台人员被要求“人在机器在”。"
+   },
+   {
+    "speaker": "courier",
+    "text": "前面是大休息的地方。军团电台要就地架台，和总部联络。"
+   }
+  ],
+  "rest": [
+   {
+    "speaker": "narrator",
+    "card": "ch4_06",
+    "text": "据第一分队报务员黄萍回忆，各军团电台常在行军大休息时就地架台，与总部联络，一般收发完电报后再追赶部队。"
+   },
+   {
+    "speaker": "courier",
+    "text": "蓄电池不多了，发报时要留意电量。"
+   }
+  ],
+  "outro": [
+   {
+    "speaker": "narrator",
+    "card": "ch4_01",
+    "text": "1935年10月19日，中央红军抵达陕北吴起镇。"
+   },
+   {
+    "speaker": "courier",
+    "text": "人在，机器在，联络就在。"
+   }
+  ]
+ }
+}

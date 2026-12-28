@@ -1,0 +1,125 @@
+{
+ "speakers": {
+  "narrator": {
+   "name": "旁白",
+   "portrait": ""
+  },
+  "courier": {
+   "name": "通信员",
+   "portrait": "res://assets/art/characters/portraits/courier.png"
+  },
+  "zeng_xisheng": {
+   "name": "曾希圣",
+   "portrait": "res://assets/art/characters/portraits/zeng_xisheng.png",
+   "narrated": true
+  },
+  "cao_xiangren": {
+   "name": "曹祥仁",
+   "portrait": "res://assets/art/characters/portraits/cao_xiangren.png",
+   "narrated": true
+  },
+  "zou_bizhao": {
+   "name": "邹毕兆",
+   "portrait": "res://assets/art/characters/portraits/zou_bizhao.png",
+   "narrated": true
+  }
+ },
+ "scenes": {
+  "intro": [
+   {
+    "speaker": "zeng_xisheng",
+    "card": "ch5_01",
+    "text": "军委二局负责无线电侦察和破译。长征出发时局长曾希圣，副局长钱壮飞。"
+   },
+   {
+    "speaker": "cao_xiangren",
+    "card": "ch5_03",
+    "text": "曹祥仁任二局破译科科长，邹毕兆任副科长。"
+   },
+   {
+    "speaker": "zou_bizhao",
+    "card": "ch5_03",
+    "text": "两人与曾希圣被研究者称为“破译三杰”。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "ch5_01",
+    "text": "长征中，侦收人员分成两个梯队，轮流侦收。"
+   },
+   {
+    "speaker": "courier",
+    "text": "夜里营地很静，正是侦听的时候。"
+   }
+  ],
+  "lesson": [
+   {
+    "speaker": "narrator",
+    "card": "ch5_05",
+    "text": "1935年1月28日，红军在土城青杠坡与川军激战。战前低估了敌军兵力，战斗未能达到预期目的。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "ch5_05",
+    "text": "二局在战斗中破译川军密码，军委决定撤出战斗，西渡赤水。"
+   },
+   {
+    "speaker": "courier",
+    "text": "情报一定要核实。译出来的电文，我要再复核一遍。"
+   }
+  ],
+  "verify": [
+   {
+    "speaker": "courier",
+    "text": "另一份电文也提到了敌军兵力。我把两份对照一下。"
+   }
+  ],
+  "chishui": [
+   {
+    "speaker": "narrator",
+    "card": "ch5_06",
+    "text": "四渡赤水期间，二局持续侦译敌军电报，为红军回师黔北、再占遵义等决策提供情报。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "ch5_08",
+    "text": "中央红军长征经过贵州期间，红四方面军电台侦译敌军电报，把中央红军周围的敌情整理后发给中央红军。"
+   },
+   {
+    "speaker": "courier",
+    "text": "我把各路敌军的位置标到地图上，看看包围圈哪里有空隙。"
+   }
+  ],
+  "wujiang": [
+   {
+    "speaker": "narrator",
+    "card": "ch5_07",
+    "text": "1935年3月30日，红军南渡乌江之际，二局侦悉周浑元、吴奇伟两部动向。"
+   },
+   {
+    "speaker": "zeng_xisheng",
+    "card": "ch5_07",
+    "text": "曾希圣建议利用掌握的敌军密码和电文格式，冒用蒋介石名义发电，把两部调开。"
+   },
+   {
+    "speaker": "courier",
+    "text": "我按掌握的电文格式来拟这份电报。格式是：收电人、命令内容、署名。"
+   }
+  ],
+  "outro": [
+   {
+    "speaker": "narrator",
+    "card": "ch5_07",
+    "text": "3月30日至31日，红军主力南渡乌江。"
+   },
+   {
+    "speaker": "narrator",
+    "card": "ch5_04",
+    "text": "毛泽东后来回忆长征时评价军委二局：“没有二局，长征是很难想象的。有了二局，我们就像打着灯笼走夜路。”"
+   },
+   {
+    "speaker": "courier",
+    "text": "原来我们手里的电码，就是夜路上的灯笼。"
+   }
+  ]
+ }
+}

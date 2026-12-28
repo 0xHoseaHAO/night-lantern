@@ -1,0 +1,30 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/equipment/practice_key.png" id="1_wk4dv"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pcf6m"]
+atlas = ExtResource("1_wk4dv")
+region = Rect2(32, 0, 32, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_odi70"]
+atlas = ExtResource("1_wk4dv")
+region = Rect2(0, 0, 32, 20)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pcf6m")
+}],
+"loop": 1,
+"name": &"down",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_odi70")
+}],
+"loop": 1,
+"name": &"up",
+"speed": 1.0
+}]

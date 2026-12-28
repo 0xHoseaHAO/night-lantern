@@ -1,0 +1,30 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/equipment/receiver_3tube.png" id="1_eqjs5"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_facy2"]
+atlas = ExtResource("1_eqjs5")
+region = Rect2(0, 0, 64, 40)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pfafd"]
+atlas = ExtResource("1_eqjs5")
+region = Rect2(64, 0, 64, 40)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_facy2")
+}],
+"loop": 1,
+"name": &"off",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pfafd")
+}],
+"loop": 1,
+"name": &"on",
+"speed": 1.0
+}]

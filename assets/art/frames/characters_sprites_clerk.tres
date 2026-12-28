@@ -1,0 +1,63 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/characters/sprites/clerk.png" id="1_1x15u"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2qsk5"]
+atlas = ExtResource("1_1x15u")
+region = Rect2(0, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gdr6l"]
+atlas = ExtResource("1_1x15u")
+region = Rect2(16, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_huw5a"]
+atlas = ExtResource("1_1x15u")
+region = Rect2(32, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ad1or"]
+atlas = ExtResource("1_1x15u")
+region = Rect2(48, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3dbgx"]
+atlas = ExtResource("1_1x15u")
+region = Rect2(64, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4pwxs"]
+atlas = ExtResource("1_1x15u")
+region = Rect2(80, 0, 16, 24)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2qsk5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gdr6l")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_huw5a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ad1or")
+}],
+"loop": 1,
+"name": &"operate",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3dbgx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4pwxs")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 6.0
+}]

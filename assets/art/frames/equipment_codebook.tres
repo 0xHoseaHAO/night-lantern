@@ -1,0 +1,30 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/equipment/codebook.png" id="1_xhsid"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rhrc8"]
+atlas = ExtResource("1_xhsid")
+region = Rect2(0, 0, 32, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hexov"]
+atlas = ExtResource("1_xhsid")
+region = Rect2(32, 0, 32, 24)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rhrc8")
+}],
+"loop": 1,
+"name": &"closed",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hexov")
+}],
+"loop": 1,
+"name": &"open",
+"speed": 1.0
+}]

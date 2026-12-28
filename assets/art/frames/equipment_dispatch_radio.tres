@@ -1,0 +1,30 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/equipment/dispatch_radio.png" id="1_4iyqd"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pffya"]
+atlas = ExtResource("1_4iyqd")
+region = Rect2(0, 0, 64, 44)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_umbtf"]
+atlas = ExtResource("1_4iyqd")
+region = Rect2(64, 0, 64, 44)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pffya")
+}],
+"loop": 1,
+"name": &"off",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_umbtf")
+}],
+"loop": 1,
+"name": &"on",
+"speed": 1.0
+}]

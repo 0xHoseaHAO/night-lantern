@@ -1,0 +1,63 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/characters/sprites/announcer.png" id="1_rt6vt"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yqger"]
+atlas = ExtResource("1_rt6vt")
+region = Rect2(0, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8hwod"]
+atlas = ExtResource("1_rt6vt")
+region = Rect2(16, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aoqnj"]
+atlas = ExtResource("1_rt6vt")
+region = Rect2(32, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i1t0u"]
+atlas = ExtResource("1_rt6vt")
+region = Rect2(48, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_afb2d"]
+atlas = ExtResource("1_rt6vt")
+region = Rect2(64, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qy3vx"]
+atlas = ExtResource("1_rt6vt")
+region = Rect2(80, 0, 16, 24)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yqger")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8hwod")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aoqnj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i1t0u")
+}],
+"loop": 1,
+"name": &"operate",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_afb2d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qy3vx")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 6.0
+}]

@@ -1,0 +1,95 @@
+{
+ "timeline_map": "res://assets/art/maps/timeline_map.png",
+ "chapters": [
+  {
+   "id": "prologue",
+   "pos": [
+    40,
+    210
+   ],
+   "level": "res://data/chapters/prologue.json",
+   "courier": "courier_civil",
+   "short": "序章"
+  },
+  {
+   "id": "ch1",
+   "pos": [
+    90,
+    150
+   ],
+   "level": "res://data/chapters/ch1.json",
+   "courier": "courier_civil",
+   "short": "1章"
+  },
+  {
+   "id": "ch2",
+   "pos": [
+    140,
+    200
+   ],
+   "level": "res://data/chapters/ch2.json",
+   "courier": "courier",
+   "short": "2章"
+  },
+  {
+   "id": "ch3",
+   "pos": [
+    190,
+    120
+   ],
+   "level": "res://data/chapters/ch3.json",
+   "courier": "courier",
+   "short": "3章"
+  },
+  {
+   "id": "ch4",
+   "pos": [
+    240,
+    170
+   ],
+   "level": "res://data/chapters/ch4.json",
+   "courier": "courier",
+   "short": "4章"
+  },
+  {
+   "id": "ch5",
+   "pos": [
+    290,
+    100
+   ],
+   "level": "res://data/chapters/ch5.json",
+   "courier": "courier",
+   "short": "5章"
+  },
+  {
+   "id": "ch6",
+   "pos": [
+    340,
+    150
+   ],
+   "level": "res://data/chapters/ch6.json",
+   "courier": "courier_eighth",
+   "short": "6章"
+  },
+  {
+   "id": "ch7",
+   "pos": [
+    390,
+    80
+   ],
+   "level": "res://data/chapters/ch7.json",
+   "courier": "courier_pla",
+   "short": "7章"
+  },
+  {
+   "id": "epilogue",
+   "pos": [
+    440,
+    120
+   ],
+   "level": "res://data/chapters/epilogue.json",
+   "courier": "courier_pla",
+   "short": "尾声"
+  }
+ ]
+}

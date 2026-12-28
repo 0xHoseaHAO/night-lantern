@@ -1,0 +1,11 @@
+《夜路灯笼》原创素材说明
+
+范围：assets/art/ 下的全部 PNG、assets/audio/ 下的全部 WAV 与 OGG，以及由它们生成的 Godot 资源。
+制作方式：由 AI 编程助手编写 tools/ 中的 Python 脚本，逐像素绘制图像、用波形合成音频。
+没有使用图像生成模型、音频生成模型、外部采样、录音或现成素材包。
+旋律为本项目新写的五声音阶短句。
+asset-manifest.json 中的 visual_reference 只是外观参考链接，参考图片没有被复制、描摹或打包进素材。
+
+使用：这些素材为《新民主主义革命通信史》课程小组作业制作，供项目组在本课程作品中使用、修改和随作品提交。
+如需在课程之外再分发或改用其他许可，由项目组决定。
+字体 assets/fonts/fusion-pixel-12px-proportional-zh_hans.ttf 不在此范围内，按 SIL OFL 1.1 使用。

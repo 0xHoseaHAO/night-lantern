@@ -1,0 +1,30 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/equipment/transmitter_50w.png" id="1_dx5sp"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oyswa"]
+atlas = ExtResource("1_dx5sp")
+region = Rect2(0, 0, 80, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o863x"]
+atlas = ExtResource("1_dx5sp")
+region = Rect2(80, 0, 80, 56)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oyswa")
+}],
+"loop": 1,
+"name": &"off",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o863x")
+}],
+"loop": 1,
+"name": &"on",
+"speed": 1.0
+}]

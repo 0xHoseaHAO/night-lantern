@@ -1,0 +1,63 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/characters/sprites/operator.png" id="1_w44iv"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bc37w"]
+atlas = ExtResource("1_w44iv")
+region = Rect2(0, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vwcnd"]
+atlas = ExtResource("1_w44iv")
+region = Rect2(16, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q7pq0"]
+atlas = ExtResource("1_w44iv")
+region = Rect2(32, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vpupt"]
+atlas = ExtResource("1_w44iv")
+region = Rect2(48, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bris6"]
+atlas = ExtResource("1_w44iv")
+region = Rect2(64, 0, 16, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l32ix"]
+atlas = ExtResource("1_w44iv")
+region = Rect2(80, 0, 16, 24)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bc37w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vwcnd")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q7pq0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vpupt")
+}],
+"loop": 1,
+"name": &"operate",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bris6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l32ix")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 6.0
+}]
