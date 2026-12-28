@@ -326,7 +326,7 @@
    "max_mistakes": 5,
    "receive_unit": 0.13,
    "receive_level": 6,
-   "trace_hold": 0.15,
+   "trace_hold": 0.8,
    "replays": 1,
    "receive_burst": 2,
    "check_whole": true,

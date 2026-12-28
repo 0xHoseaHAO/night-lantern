@@ -104,9 +104,7 @@ func _on_reset() -> void:
 	var m := morse()
 	if m.phase == MorseLogic.Phase.RECEIVE:
 		m.message = "看清信号的长短，记下点和划"
-		if m.trace_hold == 0.0:
-			m.message = "只看信号灯，听出点和划"
-		elif m.trace_hold > 0.0:
+		if m.trace_hold >= 0.0:
 			m.message = "波形很快消失，记住点和划"
 	else:
 		m.message = "按电码发出这一位"

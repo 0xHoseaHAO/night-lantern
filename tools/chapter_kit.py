@@ -127,16 +127,16 @@ def tuning(title, goal, callsign, target, start, decoys=(), width=7, limit=60, *
 
 
 # Receive difficulty ladder, one rung per receive step in chapter order.
-# unit: seconds per dot; hold: seconds the waveform stays after playback (0 = lamp only);
+# unit: seconds per dot; hold: seconds the waveform stays after playback;
 # replays: manual replays per burst; burst: digits played together.
 RECEIVE_LEVELS = [
-    (0.20, 1.5, 3, 1),
-    (0.185, 1.1, 3, 1),
-    (0.17, 0.8, 2, 1),
-    (0.155, 0.5, 2, 1),
-    (0.145, 0.35, 2, 2),
-    (0.13, 0.15, 1, 2),
-    (0.12, 0.0, 1, 2),
+    (0.20, 2.0, 3, 1),
+    (0.185, 1.7, 3, 1),
+    (0.17, 1.45, 2, 1),
+    (0.155, 1.2, 2, 1),
+    (0.145, 1.0, 2, 2),
+    (0.13, 0.8, 1, 2),
+    (0.12, 0.6, 1, 2),
 ]
 
 
