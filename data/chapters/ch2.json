@@ -240,7 +240,7 @@
    "max_mistakes": 4,
    "receive_unit": 0.185,
    "receive_level": 2,
-   "trace_hold": 1.7,
+   "trace_hold": 2.4,
    "replays": 3,
    "receive_burst": 1,
    "check_whole": true
@@ -307,7 +307,7 @@
    "max_mistakes": 4,
    "receive_unit": 0.17,
    "receive_level": 3,
-   "trace_hold": 1.45,
+   "trace_hold": 1.9,
    "replays": 2,
    "receive_burst": 1,
    "check_whole": true

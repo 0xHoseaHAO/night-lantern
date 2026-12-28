@@ -420,7 +420,7 @@
    "max_mistakes": 4,
    "receive_unit": 0.2,
    "receive_level": 1,
-   "trace_hold": 2.0,
+   "trace_hold": 3.0,
    "replays": 3,
    "receive_burst": 1,
    "check_whole": true,

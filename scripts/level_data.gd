@@ -84,6 +84,7 @@ static func relax(step: Dictionary) -> Dictionary:
 			out["low"] = 0.2
 			out["high"] = 0.8
 			out["grace"] = 3.0
+			out["wobble"] = 1.0
 			out["duration"] = float(out.get("duration", 12.0)) * 0.5
 	return out
 

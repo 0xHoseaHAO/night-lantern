@@ -245,6 +245,15 @@ func test_new_operations() -> bool:
 	p.level = 0.0
 	p.tick(0.2, -1.0)
 	check(p.state, OperationLogic.State.FAILED, "power failure")
+	var power_step: Dictionary = LevelData.load_level("res://data/chapters/ch6.json").steps.filter(func(s: Dictionary) -> bool: return s.type == "power")[0]
+	var hard := PowerLogic.new(power_step)
+	check(hard.high - hard.low < 0.4 and hard.grace < 1.5 and hard.wobble_scale > 1.0, true, "generator harder")
+	check(hard.wobble_scale * 0.24 < 0.45, true, "generator still controllable")
+	var idle := PowerLogic.new(power_step)
+	for i in 600:
+		idle.tick(0.05)
+	check(idle.mistakes > 0, true, "generator needs input")
+	check(PowerLogic.new(LevelData.relax(power_step)).wobble_scale, 1.0, "demo generator eased")
 	var table := {"1": "----"}
 	var m := MorseLogic.new({"code_table": table, "send": ["1"], "stealth": true})
 	for i in 4:
@@ -376,7 +385,7 @@ func test_receive_difficulty() -> bool:
 	check(is_equal_approx(segs[2].x - segs[1].y, m.receive_unit * 3.0), true, "gap between burst digits")
 	m.tick(m.playback_length() + 0.5)
 	check(m.trace_alpha(), 1.0, "trace holds")
-	m.tick(0.35)
+	m.tick(0.25)
 	check(is_equal_approx(m.trace_alpha(), 0.5), true, "trace fades")
 	m.tick(0.5)
 	check(m.trace_alpha(), 0.0, "trace gone")

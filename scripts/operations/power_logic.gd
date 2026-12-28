@@ -9,6 +9,7 @@ var duration: float = 12.0
 var progress: float = 0.0
 var out_time: float = 0.0
 var grace: float = 1.5
+var wobble_scale: float = 1.0
 var _clock: float = 0.0
 
 
@@ -18,6 +19,7 @@ func _init(data: Dictionary = {}) -> void:
 	low = float(config.get("low", 0.3))
 	high = float(config.get("high", 0.7))
 	grace = float(config.get("grace", 1.5))
+	wobble_scale = float(config.get("wobble", 1.0))
 	message = "把电压保持在绿色区间"
 
 
@@ -29,7 +31,7 @@ func tick(delta: float, input: float = 0.0) -> void:
 	if not is_playing():
 		return
 	_clock += delta
-	var wobble := sin(_clock * 1.3) * 0.16 + sin(_clock * 2.9 + 1.0) * 0.08
+	var wobble := (sin(_clock * 1.3) * 0.16 + sin(_clock * 2.9 + 1.0) * 0.08) * wobble_scale
 	level = clampf(level + (wobble + input * 0.45) * delta, 0.0, 1.0)
 	if in_band():
 		out_time = 0.0

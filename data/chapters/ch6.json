@@ -586,7 +586,11 @@
    "type": "power",
    "title": "保障播出",
    "goal": "稳住电压，让XNCR顺利播出",
-   "duration": 12,
+   "duration": 14,
+   "low": 0.36,
+   "high": 0.64,
+   "grace": 1.0,
+   "wobble": 1.5,
    "max_mistakes": 3,
    "place": "王皮湾"
   },

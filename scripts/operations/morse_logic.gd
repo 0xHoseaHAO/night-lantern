@@ -132,8 +132,8 @@ func trace_alpha() -> float:
 		return 1.0
 	if trace_hold == 0.0:
 		return 0.0
-	# Stay fully visible for most of the hold, then fade out.
-	var fade := minf(0.3, trace_hold)
+	# Stay fully visible for half of the hold, then fade out.
+	var fade := trace_hold * 0.5
 	return clampf((trace_hold - after_time) / fade, 0.0, 1.0)
 
 

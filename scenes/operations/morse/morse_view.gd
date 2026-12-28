@@ -259,6 +259,10 @@ func _draw_trace(c: Control) -> void:
 				break
 			var end := minf(seg.y, m.playback_time)
 			c.draw_rect(Rect2(roundf(left + seg.x * unit), y - 4, roundf((end - seg.x) * unit), 8), Color(UiKit.ACCENT, alpha))
+		if m.trace_hold > 0.0 and not m.is_playing_back():
+			var left_share := clampf(1.0 - m.after_time / m.trace_hold, 0.0, 1.0)
+			c.draw_rect(Rect2(left, 26, span, 3), UiKit.INK)
+			c.draw_rect(Rect2(left, 26, span * left_share, 3), UiKit.MUTED)
 	else:
 		var full := m.dash_time + m.tolerance * 2.0
 		var unit := span / full

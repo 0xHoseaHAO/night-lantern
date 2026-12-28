@@ -130,13 +130,13 @@ def tuning(title, goal, callsign, target, start, decoys=(), width=7, limit=60, *
 # unit: seconds per dot; hold: seconds the waveform stays after playback;
 # replays: manual replays per burst; burst: digits played together.
 RECEIVE_LEVELS = [
-    (0.20, 2.0, 3, 1),
-    (0.185, 1.7, 3, 1),
-    (0.17, 1.45, 2, 1),
-    (0.155, 1.2, 2, 1),
-    (0.145, 1.0, 2, 2),
+    (0.20, 3.0, 3, 1),
+    (0.185, 2.4, 3, 1),
+    (0.17, 1.9, 2, 1),
+    (0.155, 1.5, 2, 1),
+    (0.145, 1.1, 2, 2),
     (0.13, 0.8, 1, 2),
-    (0.12, 0.6, 1, 2),
+    (0.12, 0.5, 1, 2),
 ]
 
 
