@@ -419,6 +419,85 @@ func test_save() -> bool:
 	return true
 
 
+func test_delete_save() -> bool:
+	var s := state()
+	var index: Array = LevelData.load_level(Timeline.INDEX).chapters
+	var first := str(index[0].id)
+	s.complete_chapter(first, 2)
+	s.complete_chapter(first, 3)
+	var path: String = s.save_path
+	check(FileAccess.file_exists(path + ".bak"), true, "backup exists before delete")
+	var tmp := FileAccess.open(path + ".tmp", FileAccess.WRITE)
+	tmp.store_string("{}")
+	tmp.close()
+	s.demo_mode = true
+	check(s.delete_save(), false, "demo mode cannot delete")
+	check(s.is_completed(first), true, "demo mode keeps progress")
+
+	var vp := SubViewport.new()
+	vp.size = Vector2i(480, 270)
+	runner.root.add_child(vp)
+	viewport = vp
+	var menu := (load(s.MENU_SCENE) as PackedScene).instantiate() as Control
+	vp.add_child(menu)
+	await runner.process_frame
+	var entry: Button = menu.delete_button
+	check(entry.disabled, false, "delete entry enabled with a save")
+	entry.pressed.emit()
+	await runner.process_frame
+	await runner.process_frame
+	check(menu.confirm_layer.visible, true, "delete asks for confirmation")
+	check(s.is_completed(first), true, "progress kept until confirmed")
+	check(vp.gui_get_focus_owner() == menu.cancel_button, true, "cancel focused by default")
+	var off: Array[String] = []
+	for node in menu.confirm_layer.find_children("*", "Control", true, false):
+		var c := node as Control
+		if not Rect2(0, 0, 480, 270).encloses(c.get_global_rect()):
+			off.append("%s %s" % [c.get_class(), c.get_global_rect()])
+	check(off, [] as Array[String], "confirm dialog fits 480x270")
+	press("ui_right")
+	check(vp.gui_get_focus_owner() == menu.confirm_button, true, "focus moves to confirm")
+	press("ui_right")
+	check(vp.gui_get_focus_owner() == menu.cancel_button, true, "focus stays in dialog")
+	press("ui_cancel")
+	check(menu.confirm_layer.visible, false, "cancel closes dialog")
+	check(vp.gui_get_focus_owner() == entry, true, "focus returns to delete entry")
+	check(FileAccess.file_exists(path), true, "cancel keeps save file")
+
+	entry.pressed.emit()
+	menu.confirm_button.pressed.emit()
+	check(menu.confirm_layer.visible, false, "confirm closes dialog")
+	for suffix: String in ["", ".bak", ".tmp"]:
+		check(FileAccess.file_exists(path + suffix), false, "save file removed " + suffix)
+	check(s.unlocked_chapters.is_empty() and s.chapter_stars.is_empty(), true, "progress reset")
+	check(s.demo_mode, false, "delete leaves demo mode")
+	check(entry.disabled, true, "delete entry disabled without a save")
+	check(vp.gui_get_focus_owner() == menu.buttons.get_child(0), true, "focus returns to start")
+	s.load_game()
+	check(s.has_save(), false, "nothing restored on reload")
+	menu.free()
+
+	var timeline := (load(s.TIMELINE_SCENE) as PackedScene).instantiate() as Timeline
+	vp.add_child(timeline)
+	await runner.process_frame
+	var open: Array[int] = []
+	for i in timeline.entries.size():
+		if timeline.is_open(i):
+			open.append(i)
+	check(open, [0] as Array[int], "timeline back to first chapter")
+	check(timeline.selected, 0, "timeline selection reset")
+	timeline.free()
+
+	var codex := (load(s.CODEX_SCENE) as PackedScene).instantiate() as Codex
+	vp.add_child(codex)
+	await runner.process_frame
+	check(codex.cards.is_empty(), true, "codex emptied")
+	codex.free()
+	viewport = null
+	vp.free()
+	return true
+
+
 func test_menus() -> bool:
 	var vp := SubViewport.new()
 	vp.size = Vector2i(480, 270)

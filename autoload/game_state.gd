@@ -76,6 +76,29 @@ func save_game() -> void:
 	DirAccess.rename_absolute(tmp, save_path)
 
 
+func has_save() -> bool:
+	if not unlocked_chapters.is_empty() or not chapter_stars.is_empty():
+		return true
+	return FileAccess.file_exists(save_path) or FileAccess.file_exists(save_path + ".bak")
+
+
+## Removes the save, its backup and any leftover temp file, then resets progress.
+func delete_save() -> bool:
+	if not can_write_save():
+		return false
+	# Backup goes first so an interrupted delete cannot restore old progress.
+	for suffix: String in [".bak", ".tmp", ""]:
+		var path := save_path + suffix
+		if FileAccess.file_exists(path) and DirAccess.remove_absolute(path) != OK:
+			push_warning("Cannot delete save %s" % path)
+			return false
+	unlocked_chapters.clear()
+	chapter_stars.clear()
+	level_path = PROTOTYPE_PATH
+	level_filter = ""
+	return true
+
+
 func load_game() -> void:
 	unlocked_chapters.clear()
 	chapter_stars.clear()

@@ -119,7 +119,7 @@ func test_assets() -> bool:
 
 func test_chapter() -> bool:
 	var suite: RefCounted = (load("res://tests/chapter_tests.gd") as GDScript).new(self)
-	for t: String in ["test_chapter_data", "test_full_playthrough", "test_all_chapters", "test_new_operations", "test_demo_mode", "test_pacing", "test_space_navigation", "test_splash", "test_map", "test_save", "test_menus"]:
+	for t: String in ["test_chapter_data", "test_full_playthrough", "test_all_chapters", "test_new_operations", "test_demo_mode", "test_pacing", "test_space_navigation", "test_splash", "test_map", "test_save", "test_delete_save", "test_menus"]:
 		var finished: Variant = await suite.call(t)
 		if finished != true:
 			failed += 1
